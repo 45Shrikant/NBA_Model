@@ -11,7 +11,7 @@ The inputs these scripts read (`data/raw/public_seeds.jsonl`, `data/interim/mine
 ```python
 from google.colab import drive
 drive.mount('/content/drive')
-!git clone https://github.com/<YOUR_USER>/<YOUR_REPO>.git /content/myyatra
+!git clone https://github.com/45Shrikant/NBA_Model.git /content/myyatra
 %cd /content/myyatra
 ```
 
