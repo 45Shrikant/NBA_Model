@@ -51,3 +51,8 @@
 - DeBERTa-v3 tokenizer needs sentencepiece/tiktoken conversion in transformers 5.x -> default backbone switched to roberta-base.
 - NBA trained locally (logistic regression best by val): test accuracy 0.736, macro-F1 0.666, top-2 0.871, acceptable-action accuracy 0.977 vs majority baseline 0.212 (perfect-NLU assumption).
 - Next: run train/TRAIN_COLAB.md cells 3-5 on Colab; fill gold sets for honest evaluation.
+
+## Model training (Colab T4, roberta-base) - synthetic test split
+- Intent: acc 0.960, macro-F1 0.957 (98.7 s). Sentiment: acc 0.974, macro-F1 0.945. NER: span micro-F1 0.986. NBA (logreg, CPU): acceptable-action acc 0.977, top-2 0.871.
+- Fixed a collate bug (labels popped from dataset items -> KeyError on epoch 2).
+- Gold-set evaluation still pending (gold files empty). Summary: results/README.md.

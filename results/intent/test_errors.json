@@ -1,0 +1,132 @@
+[
+ {
+  "text": "a trek, on 16th dec would be good",
+  "true": "ACTIVITY_ENQUIRY",
+  "pred": "TRIP_PLANNING"
+ },
+ {
+  "text": "which hltel is it",
+  "true": "ACCOMMODATION_ENQUIRY",
+  "pred": "INFORMATION_REQUEST"
+ },
+ {
+  "text": "island getaway, me and my partner",
+  "true": "DESTINATION_SEARCH",
+  "pred": "ACTIVITY_ENQUIRY"
+ },
+ {
+  "text": "hii the hotel looks very basi",
+  "true": "PACKAGE_OBJECTION",
+  "pred": "ACCOMMODATION_ENQUIRY"
+ },
+ {
+  "text": "who can I czll for this",
+  "true": "HUMAN_ASSISTANCE",
+  "pred": "DESTINATION_SEARCH"
+ },
+ {
+  "text": "forts, in 15th to 18th May would be good",
+  "true": "ACTIVITY_ENQUIRY",
+  "pred": "DATE_ENQUIRY"
+ },
+ {
+  "text": "smthng like pelling",
+  "true": "DESTINATION_SEARCH",
+  "pred": "ACTIVITY_ENQUIRY"
+ },
+ {
+  "text": "dviing for  sure",
+  "true": "ACTIVITY_ENQUIRY",
+  "pred": "TRIP_PLANNING"
+ },
+ {
+  "text": "we like backwaters",
+  "true": "ACTIVITY_ENQUIRY",
+  "pred": "DESTINATION_SEARCH"
+ },
+ {
+  "text": "sir, my partner wants meditatiob",
+  "true": "ACTIVITY_ENQUIRY",
+  "pred": "TRIP_PLANNING"
+ },
+ {
+  "text": "in august month is the destination we want to go to.",
+  "true": "TRIP_PLANNING",
+  "pred": "DATE_ENQUIRY"
+ },
+ {
+  "text": "i'm on a tight schsdule for this year and would appreciate some suggestions for my next vacation spot",
+  "true": "DESTINATION_SEARCH",
+  "pred": "TRIP_PLANNING"
+ },
+ {
+  "text": "destination ideas for 10th to 14th January pls",
+  "true": "DESTINATION_SEARCH",
+  "pred": "ACTIVITY_ENQUIRY"
+ },
+ {
+  "text": "Is it a Firs Class ticket?",
+  "true": "BUDGET_ENQUIRY",
+  "pred": "INFORMATION_REQUEST"
+ },
+ {
+  "text": "could i get the proce of that train pls 🤔",
+  "true": "BUDGET_ENQUIRY",
+  "pred": "INFORMATION_REQUEST"
+ },
+ {
+  "text": "is this ticket only for one passenger? also, is it economy or business class?",
+  "true": "BUDGET_ENQUIRY",
+  "pred": "INFORMATION_REQUEST"
+ },
+ {
+  "text": "what's included in sightseeing",
+  "true": "ACTIVITY_ENQUIRY",
+  "pred": "INFORMATION_REQUEST"
+ },
+ {
+  "text": "are there any on 21st oct events happening at the moment?",
+  "true": "ACTIVITY_ENQUIRY",
+  "pred": "DATE_ENQUIRY"
+ },
+ {
+  "text": "no, i am not a huge fan of that hotel. do you have anything else?",
+  "true": "ACCOMMODATION_ENQUIRY",
+  "pred": "PACKAGE_OBJECTION"
+ },
+ {
+  "text": "I am looming for an expensive place in the centre area with free wifi",
+  "true": "ACCOMMODATION_ENQUIRY",
+  "pred": "DESTINATION_SEARCH"
+ },
+ {
+  "text": "what's the check in time",
+  "true": "ACCOMMODATION_ENQUIRY",
+  "pred": "DATE_ENQUIRY"
+ },
+ {
+  "text": "is breakfast included in the hotel",
+  "true": "ACCOMMODATION_ENQUIRY",
+  "pred": "INFORMATION_REQUEST"
+ },
+ {
+  "text": "Kindly inform me of TR6334 and  provide me with the train's identification.",
+  "true": "BOOKING_ENQUIRY",
+  "pred": "INFORMATION_REQUEST"
+ },
+ {
+  "text": "nlpe",
+  "true": "PACKAGE_OBJECTION",
+  "pred": "BOOKING_ENQUIRY"
+ },
+ {
+  "text": "nop",
+  "true": "PACKAGE_OBJECTION",
+  "pred": "BOOKING_ENQUIRY"
+ },
+ {
+  "text": "That's a considerable sum of money for 2 nights",
+  "true": "PACKAGE_OBJECTION",
+  "pred": "BUDGET_ENQUIRY"
+ }
+]

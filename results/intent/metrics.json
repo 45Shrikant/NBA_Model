@@ -1,0 +1,70 @@
+{
+  "task": "intent",
+  "model": "roberta-base",
+  "args": {
+    "task": "intent",
+    "model": "roberta-base",
+    "epochs": 5,
+    "lr": 5e-05,
+    "batch_size": 32,
+    "max_len": 64,
+    "limit": 0,
+    "seed": 42,
+    "no_save": false
+  },
+  "env": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "cuda": true,
+    "gpu": "Tesla T4",
+    "host": "colab"
+  },
+  "train_rows": 3389,
+  "train_seconds": 98.7,
+  "val_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.564,
+      "val_accuracy": 0.9029,
+      "val_macro_f1": 0.896
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2748,
+      "val_accuracy": 0.9584,
+      "val_macro_f1": 0.9555
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1041,
+      "val_accuracy": 0.9615,
+      "val_macro_f1": 0.9569
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0483,
+      "val_accuracy": 0.9599,
+      "val_macro_f1": 0.9582
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0191,
+      "val_accuracy": 0.9646,
+      "val_macro_f1": 0.9638
+    }
+  ],
+  "eval": {
+    "val": {
+      "n": 649,
+      "accuracy": 0.9646,
+      "macro_f1": 0.9638
+    },
+    "test": {
+      "n": 648,
+      "accuracy": 0.9599,
+      "macro_f1": 0.9569
+    },
+    "gold": "not available (gold set empty)"
+  }
+}

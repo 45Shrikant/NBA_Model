@@ -1,0 +1,87 @@
+[
+ {
+  "text": "you are the travel agent, you suggest",
+  "true": "NEGATIVE",
+  "pred": "NEUTRAL"
+ },
+ {
+  "text": "Hoping for a pleasant trip with by myself",
+  "true": "POSITIVE",
+  "pred": "NEUTRAL"
+ },
+ {
+  "text": "which place is best for houseboat ride",
+  "true": "NEUTRAL",
+  "pred": "POSITIVE"
+ },
+ {
+  "text": "show me packages, that's all i want",
+  "true": "NEUTRAL",
+  "pred": "NEGATIVE"
+ },
+ {
+  "text": "No thx. What is the price for tha train",
+  "true": "POSITIVE",
+  "pred": "NEUTRAL"
+ },
+ {
+  "text": "I would appreciate it if you could inform my bank about my upcoming trip to Uruguay between January and August",
+  "true": "NEUTRAL",
+  "pred": "POSITIVE"
+ },
+ {
+  "text": "no, i am not a huge fan of that hotel. do you have anything else?",
+  "true": "NEUTRAL",
+  "pred": "NEGATIVE"
+ },
+ {
+  "text": "great i'm also looking for a place to stay in the expensive price range with free parking.",
+  "true": "POSITIVE",
+  "pred": "NEUTRAL"
+ },
+ {
+  "text": "I am looking to book it for 3 nights",
+  "true": "NEUTRAL",
+  "pred": "POSITIVE"
+ },
+ {
+  "text": "the 5:52 will be fine. please book it for fve people",
+  "true": "NEUTRAL",
+  "pred": "POSITIVE"
+ },
+ {
+  "text": "I would like to book it for Friday for 7 ppl and will need a reference number",
+  "true": "NEUTRAL",
+  "pred": "POSITIVE"
+ },
+ {
+  "text": "8 days is investing a lot of money.",
+  "true": "NEGATIVE",
+  "pred": "NEUTRAL"
+ },
+ {
+  "text": "nlpe",
+  "true": "NEGATIVE",
+  "pred": "NEUTRAL"
+ },
+ {
+  "text": "nop",
+  "true": "NEGATIVE",
+  "pred": "NEUTRAL"
+ },
+ {
+  "text": "That's a considerable sum of money for 2 nights",
+  "true": "NEGATIVE",
+  "pred": "NEUTRAL"
+ },
+ {
+  "text": "doesn't matter. i also need free parking",
+  "true": "NEUTRAL",
+  "pred": "NEGATIVE"
+ },
+ {
+  "text": "That sounds interesting. Can you just give me their phone number please?",
+  "true": "NEUTRAL",
+  "pred": "POSITIVE"
+ }
+]

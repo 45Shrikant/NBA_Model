@@ -1,0 +1,170 @@
+{
+  "task": "ner",
+  "model": "roberta-base",
+  "args": {
+    "model": "roberta-base",
+    "epochs": 6,
+    "lr": 5e-05,
+    "batch_size": 32,
+    "max_len": 96,
+    "limit": 0,
+    "seed": 42,
+    "no_save": false
+  },
+  "env": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "cuda": true,
+    "gpu": "Tesla T4",
+    "host": "colab"
+  },
+  "labels": [
+    "O",
+    "B-destination",
+    "I-destination",
+    "B-budget",
+    "I-budget",
+    "B-travel_dates",
+    "I-travel_dates",
+    "B-duration",
+    "I-duration",
+    "B-preferred_activities",
+    "I-preferred_activities",
+    "B-accommodation_preference",
+    "I-accommodation_preference"
+  ],
+  "train_rows": 3089,
+  "train_seconds": 103.5,
+  "val_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7533,
+      "val_micro_f1": 0.9389
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0404,
+      "val_micro_f1": 0.97
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0223,
+      "val_micro_f1": 0.9812
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0097,
+      "val_micro_f1": 0.9806
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0044,
+      "val_micro_f1": 0.9834
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0032,
+      "val_micro_f1": 0.9871
+    }
+  ],
+  "eval": {
+    "val": {
+      "n": 592,
+      "micro": {
+        "precision": 0.9885,
+        "recall": 0.9856,
+        "f1": 0.9871,
+        "support": 696
+      },
+      "macro_f1": 0.9873,
+      "per_slot": {
+        "destination": {
+          "precision": 0.9675,
+          "recall": 0.9675,
+          "f1": 0.9675,
+          "support": 123
+        },
+        "budget": {
+          "precision": 0.9865,
+          "recall": 0.9865,
+          "f1": 0.9865,
+          "support": 148
+        },
+        "travel_dates": {
+          "precision": 0.9936,
+          "recall": 0.9936,
+          "f1": 0.9936,
+          "support": 157
+        },
+        "duration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 163
+        },
+        "preferred_activities": {
+          "precision": 0.988,
+          "recall": 0.9647,
+          "f1": 0.9762,
+          "support": 85
+        },
+        "accommodation_preference": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        }
+      }
+    },
+    "test": {
+      "n": 600,
+      "micro": {
+        "precision": 0.9867,
+        "recall": 0.9853,
+        "f1": 0.986,
+        "support": 678
+      },
+      "macro_f1": 0.9834,
+      "per_slot": {
+        "destination": {
+          "precision": 0.9758,
+          "recall": 0.9918,
+          "f1": 0.9837,
+          "support": 122
+        },
+        "budget": {
+          "precision": 0.9783,
+          "recall": 0.9854,
+          "f1": 0.9818,
+          "support": 137
+        },
+        "travel_dates": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 151
+        },
+        "duration": {
+          "precision": 0.9934,
+          "recall": 0.9934,
+          "f1": 0.9934,
+          "support": 152
+        },
+        "preferred_activities": {
+          "precision": 0.9868,
+          "recall": 0.9259,
+          "f1": 0.9554,
+          "support": 81
+        },
+        "accommodation_preference": {
+          "precision": 0.9722,
+          "recall": 1.0,
+          "f1": 0.9859,
+          "support": 35
+        }
+      }
+    },
+    "gold": "not available (gold set empty)"
+  }
+}

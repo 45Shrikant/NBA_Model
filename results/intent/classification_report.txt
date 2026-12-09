@@ -1,0 +1,40 @@
+===== val =====
+                       precision    recall  f1-score   support
+
+             GREETING      1.000     0.933     0.966        15
+        TRIP_PLANNING      0.982     0.982     0.982       112
+   DESTINATION_SEARCH      0.860     0.956     0.905        45
+       PACKAGE_SEARCH      1.000     0.962     0.980        26
+       BUDGET_ENQUIRY      1.000     0.967     0.983        90
+         DATE_ENQUIRY      0.926     0.957     0.941        92
+     ACTIVITY_ENQUIRY      0.974     0.914     0.943        81
+ACCOMMODATION_ENQUIRY      1.000     1.000     1.000        31
+      BOOKING_ENQUIRY      0.982     1.000     0.991        54
+    PACKAGE_OBJECTION      0.982     0.982     0.982        56
+  INFORMATION_REQUEST      0.913     0.913     0.913        23
+     HUMAN_ASSISTANCE      0.960     1.000     0.980        24
+
+             accuracy                          0.965       649
+            macro avg      0.965     0.964     0.964       649
+         weighted avg      0.966     0.965     0.965       649
+
+===== test =====
+                       precision    recall  f1-score   support
+
+             GREETING      1.000     1.000     1.000        15
+        TRIP_PLANNING      0.960     0.990     0.974        96
+   DESTINATION_SEARCH      0.957     0.944     0.950        71
+       PACKAGE_SEARCH      1.000     1.000     1.000        25
+       BUDGET_ENQUIRY      0.988     0.965     0.976        86
+         DATE_ENQUIRY      0.964     1.000     0.981       106
+     ACTIVITY_ENQUIRY      0.960     0.911     0.935        79
+ACCOMMODATION_ENQUIRY      0.967     0.853     0.906        34
+      BOOKING_ENQUIRY      0.956     0.977     0.966        44
+    PACKAGE_OBJECTION      0.975     0.907     0.940        43
+  INFORMATION_REQUEST      0.774     1.000     0.873        24
+     HUMAN_ASSISTANCE      1.000     0.960     0.980        25
+
+             accuracy                          0.960       648
+            macro avg      0.958     0.959     0.957       648
+         weighted avg      0.962     0.960     0.960       648
+
