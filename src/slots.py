@@ -11,6 +11,7 @@ operates on segments and offsets are rebuilt from them, so entity offsets are ex
 from __future__ import annotations
 
 import random
+import re
 from functools import lru_cache
 
 import yaml
@@ -138,7 +139,12 @@ def sample_budget(rng: random.Random) -> int:
     return rng.choice([200, 250, 300, 350, 400, 500]) * 1000
 
 
-def render_budget(v: int, rng: random.Random) -> str:
+def render_budget(v: int, rng: random.Random, bare: bool = False) -> str:
+    if bare:  # template already has a qualifier ("under {BUDGET}")
+        forms = [str(v), _fmt_indian(v), "₹" + _fmt_indian(v), "Rs " + _k(v), _k(v), _k(v)]
+        if v >= 100000 and v % 50000 == 0:
+            forms += [f"{_lakh(v)} lakh", f"{_lakh(v)}L"]
+        return rng.choice(forms)
     forms = [str(v), _fmt_indian(v), "₹" + _fmt_indian(v), "Rs " + _k(v), "Rs. " + _fmt_indian(v),
              "INR " + str(v), _k(v), _k(v), f"under {_k(v)}", f"max {_k(v)}", f"around {_k(v)}",
              f"within {_k(v)}", f"{_k(v)} total", f"{_k(v)} per person"]
@@ -309,6 +315,22 @@ def placeholders(template: str) -> list[str]:
     return PLACEHOLDER_RE.findall(template)
 
 
+QUALIFIER_RE = re.compile(r"(under|around|within|max|up to|upto|below|about|than|approx|roughly|limit)\s*$", re.I)
+DATE_PREP_RE = re.compile(r"(in|on|for|during|around|by|before|from|till|until|after|of|between|is|are|"
+                          r"maybe|probably|thinking|planning|sometime|be|was|over)\s*$", re.I)
+
+
+def date_prefix(value: str, preceding: str) -> str:
+    """Preposition to insert before a date surface when the template has none."""
+    if DATE_PREP_RE.search(preceding) or value in ("NEXT_MONTH", "NEXT_WEEK", "THIS_WEEKEND"):
+        return ""
+    if value in FESTIVALS:
+        return "during " if preceding.strip() else "around "
+    if re.match(r"^[A-Z][a-z]+ \d+$", value):
+        return "on "
+    return "in "
+
+
 def render_template(template: str, values: dict, rng: random.Random):
     """Render a template into segments.
 
@@ -331,7 +353,19 @@ def render_template(template: str, values: dict, rng: random.Random):
             v = values.get(slot)
             if v in (None, UNKNOWN):
                 v = sample_value(slot, rng)
-            segs.append([render(slot, v, rng), slot, v])
+            before = "".join(x[0] for x in segs)
+            if slot == "budget":
+                surf = render_budget(v, rng, bare=bool(QUALIFIER_RE.search(before)))
+            else:
+                surf = render(slot, v, rng)
+            if slot == "travel_dates":
+                pre = date_prefix(v, before)
+                if pre and surf.split(" ")[0].lower() in ("during", "end", "late", "early", "first",
+                                                          "start", "beginning", "last", "1st"):
+                    pre = ""
+                if pre:
+                    segs.append([pre, None, None])
+            segs.append([surf, slot, v])
         elif ph == "GROUP":
             tt = values.get("travel_type")
             if tt in (None, UNKNOWN, "NONE"):

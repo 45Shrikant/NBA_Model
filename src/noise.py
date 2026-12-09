@@ -18,7 +18,7 @@ KEY_NEIGHBOURS = {
 ABBREV = {
     "please": "pls", "you": "u", "your": "ur", "thanks": "thx", "thank you": "thx",
     "because": "bcz", "people": "ppl", "tomorrow": "tmrw", "are": "r", "okay": "ok",
-    "what": "wat", "really": "rly", "message": "msg", "before": "b4", "with": "wid",
+    "what": "wat", "really": "rly", "message": "msg", "before": "b4",
     "something": "smthng", "information": "info", "kindly": "kindly",
 }
 _ABBR_RE = re.compile(r"\b(" + "|".join(sorted(map(re.escape, ABBREV), key=len, reverse=True)) + r")\b",
