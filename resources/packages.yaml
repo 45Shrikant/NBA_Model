@@ -1,0 +1,94 @@
+# SAMPLE MyYatra package catalogue used by the agent. Prices are illustrative placeholders (INR per
+# person, twin sharing) - replace with the real catalogue before any customer use.
+# fields: id, name, destination (gazetteer canonical), style, nights, price_pp, stay, activities,
+#         inclusions, best_months (empty = all year), tags (travel types it suits)
+- {id: GOA-BCH-4N, name: "Goa Beach Escape", destination: Goa, style: BEACH, nights: 4, price_pp: 18500, stay: BEACH_RESORT,
+   activities: [beach, water sports, nightlife, sightseeing], inclusions: [breakfast, airport transfers, North Goa tour],
+   best_months: [October, November, December, January, February, March], tags: [FRIENDS, COUPLE, FAMILY]}
+- {id: GOA-LUX-5N, name: "South Goa Luxury Retreat", destination: Goa, style: BEACH, nights: 5, price_pp: 42000, stay: 5_STAR,
+   activities: [beach, spa, food tours, cruise], inclusions: [breakfast and dinner, transfers, sunset cruise],
+   best_months: [October, November, December, January, February, March], tags: [COUPLE, FAMILY]}
+- {id: KER-BKW-5N, name: "Kerala Backwaters and Hills", destination: Kerala, style: BACKWATERS, nights: 5, price_pp: 27500, stay: HOUSEBOAT,
+   activities: [houseboat stay, backwater cruise, tea gardens, ayurveda], inclusions: [breakfast, private cab, 1 night houseboat with all meals],
+   best_months: [September, October, November, December, January, February, March], tags: [COUPLE, FAMILY]}
+- {id: MNR-HIL-3N, name: "Munnar Tea Hills Getaway", destination: Munnar, style: HILLS, nights: 3, price_pp: 14500, stay: RESORT,
+   activities: [tea gardens, nature walks, waterfalls, sightseeing], inclusions: [breakfast, cab from Kochi, sightseeing],
+   best_months: [], tags: [COUPLE, FAMILY, FRIENDS]}
+- {id: ALP-HB-2N, name: "Alleppey Houseboat Weekend", destination: Alleppey, style: BACKWATERS, nights: 2, price_pp: 11000, stay: HOUSEBOAT,
+   activities: [houseboat stay, backwater cruise, boating], inclusions: [all meals on houseboat, transfers],
+   best_months: [], tags: [COUPLE, FAMILY]}
+- {id: MNL-ADV-5N, name: "Manali Adventure Week", destination: Manali, style: HILLS, nights: 5, price_pp: 21000, stay: 3_STAR,
+   activities: [paragliding, river rafting, trekking, snow activities, bonfire], inclusions: [breakfast and dinner, Volvo from Delhi, Solang Valley tour],
+   best_months: [March, April, May, June, October, November, December], tags: [FRIENDS, SOLO, COUPLE]}
+- {id: MNL-HNY-6N, name: "Manali Shimla Honeymoon", destination: Manali, style: HILLS, nights: 6, price_pp: 32000, stay: 4_STAR,
+   activities: [sightseeing, snow activities, cable car, nature walks], inclusions: [breakfast and dinner, private cab, candle-light dinner],
+   best_months: [], tags: [COUPLE]}
+- {id: SHM-FAM-4N, name: "Shimla Kufri Family Holiday", destination: Shimla, style: HILLS, nights: 4, price_pp: 17500, stay: 3_STAR,
+   activities: [toy train, sightseeing, snow activities, shopping], inclusions: [breakfast, private cab, toy train tickets],
+   best_months: [], tags: [FAMILY]}
+- {id: LDK-MTN-6N, name: "Ladakh Road and Lakes", destination: Ladakh, style: MOUNTAINS, nights: 6, price_pp: 38000, stay: CAMP,
+   activities: [road trip, bike trip, camping, stargazing, photography], inclusions: [breakfast and dinner, inner line permits, SUV with driver],
+   best_months: [May, June, July, August, September], tags: [FRIENDS, SOLO]}
+- {id: KSH-SNW-5N, name: "Kashmir Paradise", destination: Kashmir, style: MOUNTAINS, nights: 5, price_pp: 29000, stay: HOUSEBOAT,
+   activities: [skiing, snow activities, cable car, boating, sightseeing], inclusions: [breakfast and dinner, shikara ride, Gulmarg gondola],
+   best_months: [], tags: [FAMILY, COUPLE]}
+- {id: RSH-SPR-3N, name: "Rishikesh Yoga and Rafting", destination: Rishikesh, style: SPIRITUAL, nights: 3, price_pp: 12500, stay: CAMP,
+   activities: [river rafting, yoga, temple visits, camping, bungee jumping], inclusions: [all meals, rafting session, Ganga aarti visit],
+   best_months: [September, October, November, February, March, April, May], tags: [FRIENDS, SOLO]}
+- {id: CHD-SPR-9N, name: "Char Dham Yatra", destination: Char Dham, style: SPIRITUAL, nights: 9, price_pp: 46000, stay: GUEST_HOUSE,
+   activities: [temple visits, spiritual retreat, sightseeing], inclusions: [all meals, tempo traveller, darshan assistance],
+   best_months: [May, June, September, October], tags: [FAMILY]}
+- {id: NTL-HIL-3N, name: "Nainital Lakes Retreat", destination: Nainital, style: HILLS, nights: 3, price_pp: 13000, stay: 3_STAR,
+   activities: [boating, cable car, nature walks, sightseeing], inclusions: [breakfast, cab from Delhi],
+   best_months: [], tags: [FAMILY, COUPLE]}
+- {id: JIM-WLD-2N, name: "Jim Corbett Jungle Safari", destination: Jim Corbett, style: WILDLIFE, nights: 2, price_pp: 12000, stay: JUNGLE_LODGE,
+   activities: [wildlife safari, bird watching, nature walks], inclusions: [all meals, 1 jeep safari],
+   best_months: [November, December, January, February, March, April, May, June], tags: [FAMILY, FRIENDS]}
+- {id: RAJ-HER-6N, name: "Royal Rajasthan Circuit", destination: Rajasthan, style: HERITAGE, nights: 6, price_pp: 34000, stay: HERITAGE_HOTEL,
+   activities: [forts and palaces, heritage walks, desert safari, shopping], inclusions: [breakfast, private cab, Jaipur-Udaipur-Jodhpur sightseeing],
+   best_months: [October, November, December, January, February, March], tags: [FAMILY, COUPLE]}
+- {id: UDP-CPL-3N, name: "Udaipur Lake Romance", destination: Udaipur, style: HERITAGE, nights: 3, price_pp: 22000, stay: BOUTIQUE_HOTEL,
+   activities: [boating, forts and palaces, food tours], inclusions: [breakfast, lake cruise, city tour],
+   best_months: [September, October, November, December, January, February, March], tags: [COUPLE]}
+- {id: JSM-DSR-3N, name: "Jaisalmer Desert Camp", destination: Jaisalmer, style: DESERT, nights: 3, price_pp: 15500, stay: CAMP,
+   activities: [desert safari, camping, stargazing, forts and palaces], inclusions: [all meals at camp, camel safari, cultural evening],
+   best_months: [October, November, December, January, February], tags: [FRIENDS, FAMILY, COUPLE]}
+- {id: CRG-HIL-3N, name: "Coorg Coffee Country", destination: Coorg, style: HILLS, nights: 3, price_pp: 16000, stay: HOMESTAY,
+   activities: [nature walks, waterfalls, trekking, food tours], inclusions: [breakfast and dinner, plantation walk],
+   best_months: [], tags: [FAMILY, FRIENDS, COUPLE]}
+- {id: OTY-FAM-4N, name: "Ooty Kodaikanal Hills", destination: Ooty, style: HILLS, nights: 4, price_pp: 15000, stay: 3_STAR,
+   activities: [toy train, boating, tea gardens, sightseeing], inclusions: [breakfast, private cab],
+   best_months: [], tags: [FAMILY]}
+- {id: AND-ISL-5N, name: "Andaman Islands Explorer", destination: Andaman, style: BEACH, nights: 5, price_pp: 36000, stay: BEACH_RESORT,
+   activities: [scuba diving, snorkeling, island hopping, beach], inclusions: [breakfast, ferry tickets, Havelock and Neil island tours],
+   best_months: [October, November, December, January, February, March, April, May], tags: [COUPLE, FRIENDS, FAMILY]}
+- {id: SKM-MTN-5N, name: "Gangtok Darjeeling Delight", destination: Sikkim, style: MOUNTAINS, nights: 5, price_pp: 26000, stay: 3_STAR,
+   activities: [sightseeing, tea gardens, toy train, cable car], inclusions: [breakfast and dinner, private cab, Tsomgo Lake excursion],
+   best_months: [March, April, May, October, November, December], tags: [FAMILY, COUPLE]}
+- {id: MGL-HIL-4N, name: "Meghalaya Living Roots", destination: Meghalaya, style: HILLS, nights: 4, price_pp: 24000, stay: HOMESTAY,
+   activities: [trekking, waterfalls, nature walks, photography], inclusions: [breakfast and dinner, SUV with driver],
+   best_months: [October, November, December, January, February, March, April], tags: [FRIENDS, SOLO, COUPLE]}
+- {id: VNS-SPR-2N, name: "Varanasi Spiritual Weekend", destination: Varanasi, style: SPIRITUAL, nights: 2, price_pp: 9500, stay: 3_STAR,
+   activities: [temple visits, boating, heritage walks], inclusions: [breakfast, sunrise boat ride, Ganga aarti],
+   best_months: [], tags: [FAMILY, SOLO]}
+- {id: DXB-CTY-4N, name: "Dubai City Lights", destination: Dubai, style: CITY, nights: 4, price_pp: 58000, stay: 4_STAR,
+   activities: [desert safari, shopping, theme parks, cruise], inclusions: [return flights, visa, breakfast, dhow cruise dinner],
+   best_months: [October, November, December, January, February, March], tags: [FAMILY, FRIENDS, COUPLE]}
+- {id: THA-BCH-5N, name: "Thailand Phuket and Krabi", destination: Thailand, style: BEACH, nights: 5, price_pp: 52000, stay: BEACH_RESORT,
+   activities: [island hopping, snorkeling, nightlife, beach], inclusions: [return flights, breakfast, Phi Phi island tour],
+   best_months: [November, December, January, February, March, April], tags: [FRIENDS, COUPLE]}
+- {id: BAL-CPL-5N, name: "Bali Romantic Villas", destination: Bali, style: BEACH, nights: 5, price_pp: 68000, stay: POOL_VILLA,
+   activities: [beach, spa, temple visits, waterfalls], inclusions: [return flights, breakfast, private pool villa, Ubud tour],
+   best_months: [April, May, June, July, August, September, October], tags: [COUPLE]}
+- {id: MDV-LUX-4N, name: "Maldives Water Villa", destination: Maldives, style: BEACH, nights: 4, price_pp: 115000, stay: WATER_VILLA,
+   activities: [snorkeling, scuba diving, spa, beach], inclusions: [return flights, all meals, seaplane transfers],
+   best_months: [November, December, January, February, March, April], tags: [COUPLE]}
+- {id: SGP-FAM-5N, name: "Singapore Family Fun", destination: Singapore, style: CITY, nights: 5, price_pp: 72000, stay: 4_STAR,
+   activities: [theme parks, sightseeing, shopping, kids activities], inclusions: [return flights, visa, breakfast, Universal Studios, Sentosa],
+   best_months: [], tags: [FAMILY]}
+- {id: SRL-BCH-5N, name: "Sri Lanka Coast and Culture", destination: Sri Lanka, style: BEACH, nights: 5, price_pp: 48000, stay: 4_STAR,
+   activities: [beach, heritage walks, wildlife safari, tea gardens], inclusions: [return flights, breakfast, private car],
+   best_months: [December, January, February, March, April], tags: [COUPLE, FAMILY]}
+- {id: SWZ-SNW-7N, name: "Swiss Alps Classic", destination: Switzerland, style: SNOW, nights: 7, price_pp: 185000, stay: 4_STAR,
+   activities: [snow activities, cable car, sightseeing, toy train], inclusions: [return flights, visa, breakfast, Swiss travel pass],
+   best_months: [], tags: [COUPLE, FAMILY]}

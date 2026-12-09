@@ -6,3 +6,4 @@ data/interim/gemini_nba_cache.json
 data/raw/hf_cache/
 myyatra_gpu_outputs/
 models/
+.env

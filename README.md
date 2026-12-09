@@ -55,3 +55,24 @@ GPU stage (Colab): see `gpu/COLAB_RUN_ME.md`.
 | `train/train_nba.py` | logistic regression / random forest / gradient boosting on session features | CPU |
 
 Steps: `train/TRAIN_COLAB.md`. Metrics go to `results/<task>/metrics.json`; models to `models/` (git-ignored).
+
+## Agent (`agent/`)
+
+```
+customer text -> NLU (intent, sentiment, entities)  -> session state + stage
+             -> NBA (classifier, limited to playbook-allowed actions) -> package match / quote / handoff
+             -> reply (Gemini if GEMINI_API_KEY is set, else templates)
+```
+
+```bash
+python -m agent.cli             # terminal chat; prints the full analysis + NBA for every message
+streamlit run agent/app.py      # review UI: NBA output + analysis under every message
+python -m pytest tests/test_agent.py
+```
+
+- Trained models are used when present: `models/intent`, `models/sentiment`, `models/ner` (the
+  Hugging Face folders saved by `train/`, copied from Colab/Drive) and `models/nba/model.joblib`.
+  Any missing model falls back to rules (gazetteers + regex), and the start-up line shows which ones are in use.
+- Replies: copy `.env.example` to `.env` and set `GEMINI_API_KEY` (optional `GEMINI_MODEL`).
+  Gemini only writes the wording for the chosen action from catalogue facts. It cannot change the action or invent prices.
+- `resources/packages.yaml` is a **sample** catalogue with placeholder prices. Replace it with real packages.
