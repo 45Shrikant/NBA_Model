@@ -1,0 +1,251 @@
+# Customer replies to each agent NBA action.  Format:  "INTENT :: template [##POS|##NEG|##NEU]"
+# Default sentiment comes from the intent defaults in intents.yaml.
+# Categories understood by the simulator:
+#   direct / partial / multi  -> provide the asked slot (multi = plus extra slots)
+#   vague / deflect           -> no slot given (counts as a deflection of the ask)
+#   irritated                 -> negative, no slot
+#   accept / objection / info / activity_q / accommodation_q / human / change  (after packages)
+# Intent rule: replies are labelled by TOPIC (answer about budget -> BUDGET_ENQUIRY, etc.)
+OPEN_DISCOVERY:
+  direct:
+    - "TRIP_PLANNING :: planning a trip {GROUP}"
+    - "TRIP_PLANNING :: we want to go somewhere {DATES}"
+    - "DESTINATION_SEARCH :: thinking of {DESTINATION}"
+    - "TRIP_PLANNING :: looking for a {DURATION} holiday"
+    - "TRIP_PLANNING :: {MOTIVATION}, so planning a trip"
+    - "DESTINATION_SEARCH :: we want to visit {DESTINATION} {GROUP}"
+    - "TRIP_PLANNING :: we are {GROUP}, want a short trip"
+    - "TRIP_PLANNING :: trip {GROUP} sometime soon"
+    - "DESTINATION_SEARCH :: looking for {STYLE}"
+    - "TRIP_PLANNING :: just want a vacation, {MOTIVATION}"
+  multi:
+    - "TRIP_PLANNING :: {GROUP} trip to {DESTINATION} {DATES} for {DURATION}"
+    - "TRIP_PLANNING :: we want to go to {DESTINATION} for {DURATION}, budget {BUDGET}"
+    - "TRIP_PLANNING :: planning {DESTINATION} {DATES}, around {BUDGET}"
+    - "TRIP_PLANNING :: {DURATION} trip {GROUP}, budget around {BUDGET}"
+    - "DESTINATION_SEARCH :: {DESTINATION} {DATES} {GROUP}"
+    - "TRIP_PLANNING :: {MOTIVATION}. {DESTINATION} for {DURATION} maybe"
+  vague:
+    - "TRIP_PLANNING :: just exploring options"
+    - "TRIP_PLANNING :: nothing decided yet, just want to travel"
+    - "TRIP_PLANNING :: hmm we haven't planned anything yet"
+    - "TRIP_PLANNING :: just checking what is possible"
+  deflect:
+    - "DESTINATION_SEARCH :: what do you suggest?"
+    - "DESTINATION_SEARCH :: you tell me, what's good these days"
+    - "PACKAGE_SEARCH :: show me what you have"
+    - "PACKAGE_SEARCH :: any good packages right now"
+  irritated:
+    - "PACKAGE_SEARCH :: just show me packages, no questions pls ##NEG"
+    - "HUMAN_ASSISTANCE :: can I just talk to someone ##NEG"
+EXPLORE_MOTIVATION:
+  direct:
+    - "TRIP_PLANNING :: {MOTIVATION}"
+    - "TRIP_PLANNING :: honestly, {MOTIVATION}"
+    - "TRIP_PLANNING :: {MOTIVATION}, that's the main reason"
+    - "TRIP_PLANNING :: well {MOTIVATION}"
+    - "TRIP_PLANNING :: mainly because {MOTIVATION}"
+    - "TRIP_PLANNING :: {MOTIVATION}, travelling {GROUP}"
+  multi:
+    - "TRIP_PLANNING :: {MOTIVATION}, thinking {DESTINATION} for {DURATION}"
+    - "TRIP_PLANNING :: {MOTIVATION}. we like {ACTIVITY}"
+    - "TRIP_PLANNING :: {MOTIVATION}, maybe {DATES}"
+    - "TRIP_PLANNING :: {MOTIVATION}, budget around {BUDGET}"
+  vague:
+    - "TRIP_PLANNING :: no special reason, just a trip"
+    - "TRIP_PLANNING :: just felt like travelling"
+    - "TRIP_PLANNING :: nothing specific, just a holiday"
+  deflect:
+    - "DESTINATION_SEARCH :: why does that matter, just suggest places"
+    - "PACKAGE_SEARCH :: just tell me the packages you have"
+  irritated:
+    - "PACKAGE_SEARCH :: why do you need to know that, show me packages ##NEG"
+    - "HUMAN_ASSISTANCE :: too many questions, connect me to someone ##NEG"
+ASK_BUDGET:
+  direct:
+    - "BUDGET_ENQUIRY :: {BUDGET}"
+    - "BUDGET_ENQUIRY :: around {BUDGET}"
+    - "BUDGET_ENQUIRY :: our budget is {BUDGET}"
+    - "BUDGET_ENQUIRY :: {BUDGET} total"
+    - "BUDGET_ENQUIRY :: max {BUDGET} for all of us"
+    - "BUDGET_ENQUIRY :: we can go up to {BUDGET}"
+    - "BUDGET_ENQUIRY :: {BUDGET} is what we have in mind"
+    - "BUDGET_ENQUIRY :: somewhere around {BUDGET} i think"
+    - "BUDGET_ENQUIRY :: budget {BUDGET}"
+    - "BUDGET_ENQUIRY :: keep it within {BUDGET} pls"
+  partial:
+    - "BUDGET_ENQUIRY :: maybe {BUDGET}, can stretch a bit"
+    - "BUDGET_ENQUIRY :: {BUDGET} but depends on the hotel"
+  multi:
+    - "BUDGET_ENQUIRY :: {BUDGET} for {DURATION} in {DESTINATION}"
+    - "BUDGET_ENQUIRY :: {DURATION} in {DESTINATION} under {BUDGET}"
+    - "BUDGET_ENQUIRY :: around {BUDGET}, we want to go {DATES}"
+    - "BUDGET_ENQUIRY :: {BUDGET} and we prefer {ACCOMMODATION}"
+    - "BUDGET_ENQUIRY :: {BUDGET}, {GROUP}"
+  vague:
+    - "BUDGET_ENQUIRY :: not sure about the budget yet"
+    - "BUDGET_ENQUIRY :: budget not decided"
+    - "BUDGET_ENQUIRY :: depends on what you show, budget is flexible"
+    - "BUDGET_ENQUIRY :: haven't thought about the budget"
+  deflect:
+    - "BUDGET_ENQUIRY :: what would be a reasonable budget?"
+    - "BUDGET_ENQUIRY :: how much do these trips usually cost"
+    - "BUDGET_ENQUIRY :: you tell me the price first"
+  irritated:
+    - "BUDGET_ENQUIRY :: why do you need my budget, just give options ##NEG"
+    - "PACKAGE_SEARCH :: ugh just show me some packages ##NEG"
+ASK_TRAVEL_DATES:
+  direct:
+    - "DATE_ENQUIRY :: {DATES} for {DURATION}"
+    - "DATE_ENQUIRY :: {DATES}, {DURATION}"
+    - "DATE_ENQUIRY :: we are planning {DATES} for {DURATION}"
+    - "DATE_ENQUIRY :: {DURATION} trip {DATES}"
+    - "DATE_ENQUIRY :: thinking {DATES}, around {DURATION}"
+    - "DATE_ENQUIRY :: probably {DATES} and {DURATION}"
+  partial:
+    - "DATE_ENQUIRY :: {DATES}"
+    - "DATE_ENQUIRY :: sometime around {DATES}"
+    - "DATE_ENQUIRY :: {DURATION}"
+    - "DATE_ENQUIRY :: about {DURATION}, dates not fixed"
+    - "DATE_ENQUIRY :: we want to go {DATES}, duration not sure"
+  multi:
+    - "DATE_ENQUIRY :: {DATES} for {DURATION}, budget around {BUDGET}"
+    - "DATE_ENQUIRY :: {DURATION} {DATES} in {DESTINATION}"
+    - "DATE_ENQUIRY :: {DATES}, {DURATION}, {GROUP}"
+    - "DATE_ENQUIRY :: {DATES} for {DURATION}, we like {ACTIVITY}"
+  vague:
+    - "DATE_ENQUIRY :: dates are not fixed yet"
+    - "DATE_ENQUIRY :: not sure when, depends on leave"
+    - "DATE_ENQUIRY :: haven't decided the dates"
+  deflect:
+    - "DATE_ENQUIRY :: when is the best time to go?"
+    - "DATE_ENQUIRY :: which dates are cheaper"
+  irritated:
+    - "DATE_ENQUIRY :: i already told you, why ask again ##NEG"
+    - "PACKAGE_SEARCH :: just show packages for any dates ##NEG"
+ASK_DESTINATION_STYLE:
+  direct:
+    - "DESTINATION_SEARCH :: {DESTINATION}"
+    - "DESTINATION_SEARCH :: we are thinking {DESTINATION}"
+    - "DESTINATION_SEARCH :: {DESTINATION} probably"
+    - "DESTINATION_SEARCH :: something like {DESTINATION}"
+    - "DESTINATION_SEARCH :: we prefer {STYLE}"
+    - "DESTINATION_SEARCH :: {STYLE} would be nice ##POS"
+    - "DESTINATION_SEARCH :: maybe {STYLE}"
+    - "DESTINATION_SEARCH :: we like {STYLE}"
+  multi:
+    - "DESTINATION_SEARCH :: {DESTINATION}, we love {ACTIVITY}"
+    - "DESTINATION_SEARCH :: {STYLE} with {ACCOMMODATION}"
+    - "DESTINATION_SEARCH :: {DESTINATION} for {DURATION}"
+    - "DESTINATION_SEARCH :: {STYLE}, {GROUP}"
+  vague:
+    - "DESTINATION_SEARCH :: no idea where to go"
+    - "DESTINATION_SEARCH :: haven't decided the place"
+    - "DESTINATION_SEARCH :: anywhere nice is fine"
+  deflect:
+    - "DESTINATION_SEARCH :: what would you recommend?"
+    - "DESTINATION_SEARCH :: suggest some places pls"
+  irritated:
+    - "DESTINATION_SEARCH :: you are the travel agent, you suggest ##NEG"
+    - "HUMAN_ASSISTANCE :: this is taking too long, can a person help ##NEG"
+EXPLORE_ACTIVITIES:
+  direct:
+    - "ACTIVITY_ENQUIRY :: {ACTIVITY}"
+    - "ACTIVITY_ENQUIRY :: we like {ACTIVITY}"
+    - "ACTIVITY_ENQUIRY :: mostly {ACTIVITY}"
+    - "ACTIVITY_ENQUIRY :: {ACTIVITY} and some {ACTIVITY}"
+    - "ACTIVITY_ENQUIRY :: we enjoy {ACTIVITY}"
+    - "ACTIVITY_ENQUIRY :: {ACTIVITY} for sure ##POS"
+  multi:
+    - "ACTIVITY_ENQUIRY :: {ACTIVITY}, and we want {ACCOMMODATION}"
+    - "ACTIVITY_ENQUIRY :: {ACTIVITY} in {DESTINATION}"
+    - "ACTIVITY_ENQUIRY :: {ACTIVITY}, {DATES} would be good"
+  vague:
+    - "ACTIVITY_ENQUIRY :: nothing specific, just relaxing"
+    - "ACTIVITY_ENQUIRY :: not sure about activities"
+    - "ACTIVITY_ENQUIRY :: anything is fine for activities"
+  deflect:
+    - "ACTIVITY_ENQUIRY :: what activities do you suggest?"
+    - "ACTIVITY_ENQUIRY :: what is popular there"
+  irritated:
+    - "ACTIVITY_ENQUIRY :: activities don't matter, just send the plan ##NEG"
+EXPLORE_BONDING_ACTIVITIES:
+  direct:
+    - "ACTIVITY_ENQUIRY :: kids love {ACTIVITY}"
+    - "ACTIVITY_ENQUIRY :: we all enjoy {ACTIVITY} together ##POS"
+    - "ACTIVITY_ENQUIRY :: something like {ACTIVITY} for the group"
+    - "ACTIVITY_ENQUIRY :: {ACTIVITY} would be fun for all of us ##POS"
+    - "ACTIVITY_ENQUIRY :: my partner wants {ACTIVITY}"
+    - "ACTIVITY_ENQUIRY :: {ACTIVITY} and a {ACTIVITY} evening"
+  multi:
+    - "ACTIVITY_ENQUIRY :: {ACTIVITY}, and a {ACCOMMODATION} where we can all stay together"
+    - "ACTIVITY_ENQUIRY :: {ACTIVITY} for everyone, budget {BUDGET}"
+  vague:
+    - "ACTIVITY_ENQUIRY :: haven't thought about group activities"
+    - "ACTIVITY_ENQUIRY :: not sure, everyone likes different things"
+  deflect:
+    - "ACTIVITY_ENQUIRY :: what do families usually do there?"
+    - "ACTIVITY_ENQUIRY :: what fun things can we do together"
+  irritated:
+    - "ACTIVITY_ENQUIRY :: we will figure out activities ourselves ##NEG"
+RECOMMEND_PACKAGE:
+  accept:
+    - "BOOKING_ENQUIRY :: looks good, how do I book"
+    - "BOOKING_ENQUIRY :: perfect, let's book it"
+    - "BOOKING_ENQUIRY :: nice, send me the quotation"
+    - "BOOKING_ENQUIRY :: this one works, please proceed"
+    - "BOOKING_ENQUIRY :: great, we will take it"
+    - "BOOKING_ENQUIRY :: love it, what are the next steps"
+    - "BOOKING_ENQUIRY :: ok ##NEU"
+    - "BOOKING_ENQUIRY :: yes"
+    - "BOOKING_ENQUIRY :: sure"
+    - "BOOKING_ENQUIRY :: ok book it for {DATES}"
+  objection:
+    - "PACKAGE_OBJECTION :: this is too expensive for us"
+    - "PACKAGE_OBJECTION :: {BUDGET} is all we have, anything cheaper?"
+    - "PACKAGE_OBJECTION :: not what I expected, why is it so costly"
+    - "PACKAGE_OBJECTION :: too costly"
+    - "PACKAGE_OBJECTION :: the hotel doesn't look great"
+    - "PACKAGE_OBJECTION :: over our budget"
+    - "PACKAGE_OBJECTION :: hmm, don't like this one"
+    - "PACKAGE_OBJECTION :: we wanted {ACCOMMODATION}, not this"
+    - "PACKAGE_OBJECTION :: this doesn't have {ACTIVITY}"
+    - "PACKAGE_OBJECTION :: price is too high for {DURATION}"
+  info:
+    - "INFORMATION_REQUEST :: does it include flights"
+    - "INFORMATION_REQUEST :: are meals included"
+    - "INFORMATION_REQUEST :: what is the cancellation policy"
+    - "INFORMATION_REQUEST :: is airport pickup included"
+    - "INFORMATION_REQUEST :: can you share the day wise itinerary"
+  activity_q:
+    - "ACTIVITY_ENQUIRY :: does it include {ACTIVITY}"
+    - "ACTIVITY_ENQUIRY :: what activities are covered"
+  accommodation_q:
+    - "ACCOMMODATION_ENQUIRY :: which hotel is it"
+    - "ACCOMMODATION_ENQUIRY :: is it a {ACCOMMODATION}"
+    - "ACCOMMODATION_ENQUIRY :: can we upgrade to {ACCOMMODATION}"
+  human:
+    - "HUMAN_ASSISTANCE :: can someone call me to discuss this"
+    - "HUMAN_ASSISTANCE :: i'd like to talk to an agent about this package"
+  change:
+    - "DATE_ENQUIRY :: can we do it {DATES} instead"
+    - "BUDGET_ENQUIRY :: can you keep it under {BUDGET}"
+SHOW_ALTERNATIVE:
+  accept:
+    - "BOOKING_ENQUIRY :: this one is better, let's book"
+    - "BOOKING_ENQUIRY :: ok this works, send the quote"
+    - "BOOKING_ENQUIRY :: much better, go ahead"
+    - "BOOKING_ENQUIRY :: yes this is fine, proceed ##NEU"
+    - "BOOKING_ENQUIRY :: great, finalize this one"
+  objection:
+    - "PACKAGE_OBJECTION :: still too expensive"
+    - "PACKAGE_OBJECTION :: this is also not good"
+    - "PACKAGE_OBJECTION :: no, still over budget"
+    - "PACKAGE_OBJECTION :: worse than the first one"
+    - "PACKAGE_OBJECTION :: not happy with this either"
+  info:
+    - "INFORMATION_REQUEST :: what is different in this one"
+    - "INFORMATION_REQUEST :: is breakfast included in this"
+  human:
+    - "HUMAN_ASSISTANCE :: let me talk to someone ##NEG"
+    - "HUMAN_ASSISTANCE :: can a person call me and sort this out"

@@ -1,0 +1,27 @@
+# Objection pools by reason (used after RECOMMEND_PACKAGE / SHOW_ALTERNATIVE).
+# Format: "INTENT :: template [##TAG]". Objections are always NEGATIVE by rule.
+price:
+  - "PACKAGE_OBJECTION :: this is too expensive for us"
+  - "PACKAGE_OBJECTION :: {BUDGET} is all we have, anything cheaper?"
+  - "PACKAGE_OBJECTION :: way over budget"
+  - "PACKAGE_OBJECTION :: can you do it for less"
+  - "PACKAGE_OBJECTION :: price is too much for {DURATION}"
+  - "PACKAGE_OBJECTION :: we said {BUDGET}, this is way more"
+  - "PACKAGE_OBJECTION :: that's double our budget"
+  - "PACKAGE_OBJECTION :: costly yaar, any discount"
+  - "PACKAGE_OBJECTION :: found it cheaper online"
+  - "PACKAGE_OBJECTION :: expected it under {BUDGET}"
+quality:
+  - "PACKAGE_OBJECTION :: the hotel looks very basic"
+  - "PACKAGE_OBJECTION :: reviews of this hotel are bad"
+  - "PACKAGE_OBJECTION :: we wanted {ACCOMMODATION}, this is not that"
+  - "PACKAGE_OBJECTION :: rooms look small in the photos"
+  - "PACKAGE_OBJECTION :: not a fan of this resort"
+fit:
+  - "PACKAGE_OBJECTION :: this doesn't include {ACTIVITY}"
+  - "PACKAGE_OBJECTION :: itinerary is too hectic for us"
+  - "PACKAGE_OBJECTION :: too much travel time in this"
+  - "PACKAGE_OBJECTION :: we wanted {DESTINATION}, why this place"
+  - "PACKAGE_OBJECTION :: dates are wrong, we said {DATES}"
+  - "PACKAGE_OBJECTION :: not suitable for kids"
+  - "PACKAGE_OBJECTION :: too short, we wanted {DURATION}"

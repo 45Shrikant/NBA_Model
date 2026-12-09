@@ -62,8 +62,10 @@ KEYWORD_RULES = [  # (intent, regex) in priority order
 _KW = [(i, re.compile(p, re.I)) for i, p in KEYWORD_RULES]
 
 
-def keyword_intent(text: str, original_label: str | None = None) -> str | None:
-    if original_label and original_label in ORIG_LABEL_MAP:
+def keyword_intent(text: str, original_label: str | None = None, source: str = "") -> str | None:
+    # Dialogue-level active intents (MultiWOZ/SGD) persist across turns, so they are too coarse
+    # to map per utterance; only single-utterance datasets use the original-label map.
+    if source in ("clinc150", "massive") and original_label in ORIG_LABEL_MAP:
         return ORIG_LABEL_MAP[original_label]
     for intent, rx in _KW:
         if rx.search(text):
@@ -124,7 +126,7 @@ def build(cfg) -> int:
         seen.add(k)
         out.append({"id": r["id"], "template": t, "text": r["text"], "source": r["source"],
                     "original_label": r["original_label"], "n_placeholders": n_ph,
-                    "kw_intent": keyword_intent(r["text"], r["original_label"])})
+                    "kw_intent": keyword_intent(r["text"], r["original_label"], r["source"])})
     n = write_jsonl(path(cfg, "interim", "mined_templates.jsonl"), out)
     log(f"[mine] {n} templates mined from {len(seeds)} seeds "
         f"({sum(1 for o in out if o['n_placeholders'])} with placeholders, "

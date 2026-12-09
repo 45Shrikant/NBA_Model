@@ -11,3 +11,8 @@
 - src/mine_templates.py delexicalizes mapped spans; drops utterances with unmapped named spans. Small run: 573 templates from 1000 seeds (47 with placeholders).
 - Known issues: MultiWOZ 2.2 categorical slots (area, stars, day) have no spans, so many mined templates have 0 placeholders. Mined/public rows are excluded from the NER export (incomplete span annotation for our schema).
 - Next: hand-written templates + noise.
+
+## Stage 3 - hand-written templates + noise
+- Done: intents.yaml (>=30 templates per intent, 12 intents), replies_to_actions.yaml (replies per NBA action: direct/partial/multi/vague/deflect/irritated + post-package categories), openers.yaml, objections.yaml; src/noise.py (segment-based noise, offsets rebuilt), src/templates.py (banks + generator + rule-based sentiment adjustment).
+- Tests: 10,000 noisy generations keep offsets valid and token-aligned (tests/test_noise.py).
+- Next: Colab GPU scripts.
