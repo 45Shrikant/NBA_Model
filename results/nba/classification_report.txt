@@ -1,0 +1,38 @@
+===== val =====
+                            precision    recall  f1-score   support
+
+            OPEN_DISCOVERY      1.000     1.000     1.000        59
+        EXPLORE_MOTIVATION      0.077     0.040     0.053        25
+        EXPLORE_ACTIVITIES      0.294     0.161     0.208        62
+                ASK_BUDGET      0.521     0.685     0.592        89
+          ASK_TRAVEL_DATES      0.542     0.510     0.525       102
+     ASK_DESTINATION_STYLE      0.222     0.294     0.253        34
+EXPLORE_BONDING_ACTIVITIES      0.500     0.667     0.571        24
+         RECOMMEND_PACKAGE      1.000     0.976     0.988       164
+          SHOW_ALTERNATIVE      1.000     1.000     1.000        56
+            SEND_QUOTATION      1.000     1.000     1.000        91
+             HUMAN_HANDOFF      0.897     0.972     0.933        36
+
+                  accuracy                          0.743       742
+                 macro avg      0.641     0.664     0.648       742
+              weighted avg      0.733     0.743     0.734       742
+
+===== test =====
+                            precision    recall  f1-score   support
+
+            OPEN_DISCOVERY      1.000     1.000     1.000        58
+        EXPLORE_MOTIVATION      0.208     0.200     0.204        25
+        EXPLORE_ACTIVITIES      0.227     0.098     0.137        51
+                ASK_BUDGET      0.519     0.745     0.611        94
+          ASK_TRAVEL_DATES      0.533     0.483     0.507       116
+     ASK_DESTINATION_STYLE      0.415     0.378     0.395        45
+EXPLORE_BONDING_ACTIVITIES      0.439     0.667     0.529        27
+         RECOMMEND_PACKAGE      1.000     0.937     0.968       159
+          SHOW_ALTERNATIVE      1.000     1.000     1.000        43
+            SEND_QUOTATION      1.000     1.000     1.000        86
+             HUMAN_HANDOFF      0.979     0.979     0.979        47
+
+                  accuracy                          0.736       751
+                 macro avg      0.665     0.681     0.666       751
+              weighted avg      0.732     0.736     0.729       751
+

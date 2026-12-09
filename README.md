@@ -46,3 +46,12 @@ GPU stage (Colab): see `gpu/COLAB_RUN_ME.md`.
 
 ## Docs
 `docs/labeling_guide.md` (labels, topic rule, NBA playbook), `docs/decisions.md`, `docs/dataset_report.md`, `PROGRESS.md`.
+
+## Training (`train/`)
+| script | model | where |
+|---|---|---|
+| `train/train_text_clf.py --task intent\|sentiment` | fine-tuned `roberta-base`, class-weighted | Colab GPU |
+| `train/train_ner.py` | `roberta-base` token classification (BIO), span-level F1 | Colab GPU |
+| `train/train_nba.py` | logistic regression / random forest / gradient boosting on session features | CPU |
+
+Steps: `train/TRAIN_COLAB.md`. Metrics go to `results/<task>/metrics.json`; models to `models/` (git-ignored).

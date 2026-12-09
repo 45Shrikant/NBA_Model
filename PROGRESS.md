@@ -44,3 +44,10 @@
 - Fix before merging: paraphrases of mined public templates now take the zero-shot label of their source template (dropped if it was low-confidence) and are excluded from NER (unannotated place names).
 - Result (`--merge-gpu-outputs`): 900 conversations, 5,028 NBA turns, 1,057 single messages, 4,686 intent/sentiment rows, 4,281 NER rows; sources template 76.7% / paraphrase 19.7% / public_seed 3.6%; 0 validation errors; near-dup 4.6%; no class below 100.
 - Known issue: a few placeholder paraphrases read unnaturally ("I believe it is located near Rs 130k"); catch them in manual review.
+
+## Training scripts
+- Done: train/train_text_clf.py (intent/sentiment), train/train_ner.py, train/train_nba.py, train/TRAIN_COLAB.md. Plain PyTorch loops (no Trainer/accelerate), best epoch by val score, eval on val/test/gold.
+- Smoke tests on CPU passed for all three transformer scripts (DistilBERT/RoBERTa, small subsets); NER reached val micro-F1 0.88 on 500 rows/4 epochs, so decoding works. Smoke results were deleted.
+- DeBERTa-v3 tokenizer needs sentencepiece/tiktoken conversion in transformers 5.x -> default backbone switched to roberta-base.
+- NBA trained locally (logistic regression best by val): test accuracy 0.736, macro-F1 0.666, top-2 0.871, acceptable-action accuracy 0.977 vs majority baseline 0.212 (perfect-NLU assumption).
+- Next: run train/TRAIN_COLAB.md cells 3-5 on Colab; fill gold sets for honest evaluation.

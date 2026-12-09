@@ -1,0 +1,95 @@
+{
+  "task": "nba",
+  "best_model": "logreg",
+  "features": "structured",
+  "args": {
+    "text": false,
+    "seed": 42
+  },
+  "env": {
+    "python": "3.13.1",
+    "torch": "2.10.0+cpu",
+    "transformers": "5.27.0",
+    "cuda": false,
+    "gpu": null,
+    "host": "local"
+  },
+  "train_rows": 3535,
+  "train_seconds": 40.0,
+  "model_comparison": {
+    "majority_baseline": {
+      "val": {
+        "accuracy": 0.221,
+        "macro_f1": 0.0329,
+        "top2_accuracy": 0.341,
+        "acceptable_accuracy": 0.221
+      },
+      "test": {
+        "accuracy": 0.2117,
+        "macro_f1": 0.0318,
+        "top2_accuracy": 0.3369,
+        "acceptable_accuracy": 0.2117
+      }
+    },
+    "logreg": {
+      "val": {
+        "accuracy": 0.7426,
+        "macro_f1": 0.6476,
+        "top2_accuracy": 0.8814,
+        "acceptable_accuracy": 0.9798
+      },
+      "test": {
+        "accuracy": 0.7364,
+        "macro_f1": 0.6664,
+        "top2_accuracy": 0.8708,
+        "acceptable_accuracy": 0.9774
+      }
+    },
+    "random_forest": {
+      "val": {
+        "accuracy": 0.7305,
+        "macro_f1": 0.6176,
+        "top2_accuracy": 0.8598,
+        "acceptable_accuracy": 0.9784
+      },
+      "test": {
+        "accuracy": 0.7297,
+        "macro_f1": 0.6632,
+        "top2_accuracy": 0.8642,
+        "acceptable_accuracy": 0.9787
+      }
+    },
+    "hist_gbdt": {
+      "val": {
+        "accuracy": 0.7305,
+        "macro_f1": 0.6426,
+        "top2_accuracy": 0.8639,
+        "acceptable_accuracy": 0.9757
+      },
+      "test": {
+        "accuracy": 0.723,
+        "macro_f1": 0.6729,
+        "top2_accuracy": 0.8628,
+        "acceptable_accuracy": 0.9734
+      }
+    }
+  },
+  "eval": {
+    "val": {
+      "n": 742,
+      "accuracy": 0.7426,
+      "macro_f1": 0.6476,
+      "top2_accuracy": 0.8814,
+      "acceptable_accuracy": 0.9798
+    },
+    "test": {
+      "n": 751,
+      "accuracy": 0.7364,
+      "macro_f1": 0.6664,
+      "top2_accuracy": 0.8708,
+      "acceptable_accuracy": 0.9774
+    },
+    "gold": "not available (gold set empty)"
+  },
+  "note": "intent/sentiment inputs are dataset labels (perfect-NLU assumption)"
+}
