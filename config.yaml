@@ -28,10 +28,10 @@ simulation:
     frustrated: 0.08
   # sales style -> preference weights over ask actions (label is sampled from acceptable asks)
   sales_styles:
-    budget_first:      {ASK_BUDGET: 5, ASK_TRAVEL_DATES: 2, ASK_DESTINATION_STYLE: 2, EXPLORE_MOTIVATION: 1, EXPLORE_ACTIVITIES: 1, EXPLORE_BONDING_ACTIVITIES: 1}
-    motivation_first:  {EXPLORE_MOTIVATION: 5, ASK_DESTINATION_STYLE: 2, ASK_BUDGET: 2, ASK_TRAVEL_DATES: 2, EXPLORE_ACTIVITIES: 2, EXPLORE_BONDING_ACTIVITIES: 2}
-    dates_first:       {ASK_TRAVEL_DATES: 5, ASK_BUDGET: 2, ASK_DESTINATION_STYLE: 2, EXPLORE_MOTIVATION: 1, EXPLORE_ACTIVITIES: 1, EXPLORE_BONDING_ACTIVITIES: 1}
-    destination_first: {ASK_DESTINATION_STYLE: 5, EXPLORE_ACTIVITIES: 3, EXPLORE_BONDING_ACTIVITIES: 3, ASK_BUDGET: 2, ASK_TRAVEL_DATES: 2, EXPLORE_MOTIVATION: 1}
+    budget_first:      {ASK_BUDGET: 5, ASK_TRAVEL_DATES: 2, ASK_DESTINATION_STYLE: 2, EXPLORE_MOTIVATION: 1, EXPLORE_ACTIVITIES: 1, EXPLORE_BONDING_ACTIVITIES: 4}
+    motivation_first:  {EXPLORE_MOTIVATION: 5, ASK_DESTINATION_STYLE: 2, ASK_BUDGET: 2, ASK_TRAVEL_DATES: 2, EXPLORE_ACTIVITIES: 2, EXPLORE_BONDING_ACTIVITIES: 5}
+    dates_first:       {ASK_TRAVEL_DATES: 5, ASK_BUDGET: 2, ASK_DESTINATION_STYLE: 2, EXPLORE_MOTIVATION: 1, EXPLORE_ACTIVITIES: 1, EXPLORE_BONDING_ACTIVITIES: 4}
+    destination_first: {ASK_DESTINATION_STYLE: 5, EXPLORE_ACTIVITIES: 2, EXPLORE_BONDING_ACTIVITIES: 6, ASK_BUDGET: 2, ASK_TRAVEL_DATES: 2, EXPLORE_MOTIVATION: 1}
   sales_style_weights: {budget_first: 0.3, motivation_first: 0.25, dates_first: 0.2, destination_first: 0.25}
   max_asks_per_action: 2        # one ask + one re-ask after a deflection, then move on
   early_core_threshold: 3       # EXPLORE_MOTIVATION only while fewer than this many core slots are known

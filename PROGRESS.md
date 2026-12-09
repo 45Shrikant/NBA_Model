@@ -16,3 +16,14 @@
 - Done: intents.yaml (>=30 templates per intent, 12 intents), replies_to_actions.yaml (replies per NBA action: direct/partial/multi/vague/deflect/irritated + post-package categories), openers.yaml, objections.yaml; src/noise.py (segment-based noise, offsets rebuilt), src/templates.py (banks + generator + rule-based sentiment adjustment).
 - Tests: 10,000 noisy generations keep offsets valid and token-aligned (tests/test_noise.py).
 - Next: Colab GPU scripts.
+
+## Stage 4 - Colab GPU scripts
+- Done: gpu/weak_label_intent.py, gpu/verify_sentiment.py, gpu/paraphrase_templates.py (batched, fp16, no_grad, resumable, model fallbacks), gpu/COLAB_RUN_ME.md.
+- Not run here (no GPU). A local CPU smoke test failed on an environment issue (installing `datasets` pulled huggingface-hub 2.x, incompatible with the installed transformers); upgrading transformers locally. Colab installs fresh versions.
+- Known issue: diverse beam search may be unavailable in newer transformers; script falls back to nucleus sampling.
+
+## Stage 5 - state, NBA rules, simulator
+- Done: src/state.py, src/nba_rules.py (rules R1-R7 incl. post-package R4b and a fallback R7; optional Gemini hook), src/simulate.py (8 scenarios, 4 sales styles, personas, label-conflict registry, single-message pools).
+- 300-conversation trial: 1651 turns, all 11 NBA actions and 5 stages present; EXPLORE_BONDING_ACTIVITIES was rare (21) -> raised its style weights.
+- Tests: tests/test_state_nba.py covers every rule branch.
+- Next: validation, splits, exports, report, build orchestrator.

@@ -351,6 +351,11 @@ def render_template(template: str, values: dict, rng: random.Random):
         elif ph in PLACEHOLDER_TO_SLOT:
             slot = PLACEHOLDER_TO_SLOT[ph]
             v = values.get(slot)
+            occ = sum(1 for x in segs if x[1] == slot)
+            if isinstance(v, list):  # e.g. several activities: use them in order
+                v = v[occ] if occ < len(v) else None
+            elif occ and slot == "preferred_activities":
+                v = None  # second {ACTIVITY} gets a fresh value
             if v in (None, UNKNOWN):
                 v = sample_value(slot, rng)
             before = "".join(x[0] for x in segs)
