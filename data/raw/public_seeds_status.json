@@ -2,26 +2,26 @@
   "clinc150": {
     "ok": true,
     "loaded": 1400,
-    "kept": 200
+    "kept": 1400
   },
   "massive": {
     "ok": true,
     "loaded": 742,
-    "kept": 200
+    "kept": 740
   },
   "multiwoz22": {
     "ok": true,
     "loaded": 66294,
-    "kept": 200
+    "kept": 4000
   },
   "sgd": {
     "ok": true,
     "loaded": 50321,
-    "kept": 200
+    "kept": 4000
   },
   "tweet_eval": {
     "ok": true,
     "loaded": 45615,
-    "kept": 200
+    "kept": 4000
   }
 }

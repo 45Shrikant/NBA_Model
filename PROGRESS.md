@@ -27,3 +27,10 @@
 - 300-conversation trial: 1651 turns, all 11 NBA actions and 5 stages present; EXPLORE_BONDING_ACTIVITIES was rare (21) -> raised its style weights.
 - Tests: tests/test_state_nba.py covers every rule branch.
 - Next: validation, splits, exports, report, build orchestrator.
+
+## Stage 6 - validation, exports, report
+- Done: src/validate.py (labels, offsets, full state/stage/NBA replay, handoff/quotation/re-ask checks, conflicting duplicates, MinHash near-dup), src/export.py (splits, intent/sentiment/NER/NBA exports, gold templates, review sample), src/report.py, src/build.py, docs/labeling_guide.md, README.md.
+- Full run (no GPU, no API key): 900 conversations, 4,827 NBA turns, 1,087 single messages; 0 validation errors; near-dup rate 5.1%; 49.1% of turns slot-free; no class below min_per_class=100. Numbers: docs/dataset_report.md.
+- Tests: 17 pass (offsets after noise, BIO round trip, state merge, every NBA rule, simulator passes validate, determinism, split leakage, GPU-merge path).
+- Known issues: GPU stage not yet run (needs Colab); public-seed intents are keyword-rule labels until zero-shot labels are merged; sentiment is ~80% NEUTRAL; GREETING is the smallest intent class.
+- Next (user): run gpu/COLAB_RUN_ME.md, then `python -m src.build --merge-gpu-outputs`; review data/review/*.csv; fill gold templates.

@@ -18,6 +18,7 @@ from .state import SessionState, extractions_from_message
 from .templates import (generate, intent_bank, objection_bank, opener_bank, reply_bank)
 
 PARAPHRASE_PROB = 0.35   # chance to use a paraphrase of a template when paraphrases exist
+MIN_PUBLIC_POOL = 20     # an intent uses public-seed templates only if it has at least this many
 PUBLIC_SHARE = 0.25      # share of single-pool messages drawn from public-seed templates (when available)
 
 
@@ -277,7 +278,7 @@ def build_single_pool(cfg: dict, pools: Pools, gen: Generator, conv_rows: list[d
         need = max(sim["min_per_intent"] - have[intent], 0) + sim["single_pool_extra_per_intent"]
         for _ in range(need):
             opts = [(f"intent:{intent}", pools.intent[intent])]
-            if pools.public.get(intent) and rng.random() < PUBLIC_SHARE:
+            if len(pools.public.get(intent, [])) >= MIN_PUBLIC_POOL and rng.random() < PUBLIC_SHARE:
                 opts.insert(0, (f"public:{intent}", pools.public[intent]))
             m = gen.make(opts, {}, rng, require_new=True)
             rec = {"msg_id": f"s{len(out):05d}", "text": m["text"], "intent": m["intent"],

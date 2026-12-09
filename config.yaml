@@ -14,7 +14,7 @@ simulation:
   n_conversations: 900
   max_turns: 10
   min_per_intent: 150          # single-message pool tops each intent up to this many (overall)
-  single_pool_extra_per_intent: 60  # extra standalone messages per intent on top of the top-up
+  single_pool_extra_per_intent: 80  # extra standalone messages per intent on top of the top-up
   max_resample_on_conflict: 25
   # scenario type -> weight
   scenarios:
@@ -63,7 +63,7 @@ noise:
 validation:
   near_dup_jaccard: 0.85        # token-set Jaccard at/above which two distinct messages are near-duplicates
   near_dup_min_tokens: 4        # only messages with at least this many tokens are checked
-  near_dup_max_rate: 0.75       # fail if the share of checked messages with a near-duplicate exceeds this
+  near_dup_max_rate: 0.20       # fail if the share of checked messages with a near-duplicate exceeds this
   min_no_slot_share: 0.15       # realism: share of customer messages without any extractable slot
 
 split:
