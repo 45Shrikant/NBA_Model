@@ -1,0 +1,127 @@
+# canonical | style | aliases (comma separated, optional)
+Goa|BEACH|goa,north goa,south goa
+Kerala|BACKWATERS|kerala,gods own country
+Munnar|HILLS|munnar
+Alleppey|BACKWATERS|alleppey,alappuzha
+Kochi|CITY|kochi,cochin
+Wayanad|HILLS|wayanad
+Kovalam|BEACH|kovalam
+Varkala|BEACH|varkala
+Thekkady|WILDLIFE|thekkady
+Manali|HILLS|manali
+Shimla|HILLS|shimla
+Kasol|HILLS|kasol
+Dharamshala|HILLS|dharamshala,mcleodganj,mcleod ganj
+Dalhousie|HILLS|dalhousie
+Spiti Valley|MOUNTAINS|spiti,spiti valley
+Ladakh|MOUNTAINS|ladakh,leh,leh ladakh
+Kashmir|MOUNTAINS|kashmir
+Srinagar|HILLS|srinagar
+Gulmarg|SNOW|gulmarg
+Pahalgam|HILLS|pahalgam
+Rishikesh|SPIRITUAL|rishikesh
+Haridwar|SPIRITUAL|haridwar
+Mussoorie|HILLS|mussoorie
+Nainital|HILLS|nainital
+Jim Corbett|WILDLIFE|jim corbett,corbett
+Auli|SNOW|auli
+Kedarnath|SPIRITUAL|kedarnath
+Badrinath|SPIRITUAL|badrinath
+Char Dham|SPIRITUAL|char dham,chardham
+Valley of Flowers|MOUNTAINS|valley of flowers
+Jaipur|HERITAGE|jaipur,pink city
+Udaipur|HERITAGE|udaipur,city of lakes
+Jodhpur|HERITAGE|jodhpur
+Jaisalmer|DESERT|jaisalmer
+Pushkar|SPIRITUAL|pushkar
+Mount Abu|HILLS|mount abu
+Ranthambore|WILDLIFE|ranthambore
+Rajasthan|HERITAGE|rajasthan
+Agra|HERITAGE|agra
+Varanasi|SPIRITUAL|varanasi,banaras,kashi
+Delhi|CITY|delhi,new delhi
+Amritsar|SPIRITUAL|amritsar
+Mumbai|CITY|mumbai,bombay
+Lonavala|HILLS|lonavala
+Mahabaleshwar|HILLS|mahabaleshwar
+Alibaug|BEACH|alibaug
+Ajanta Ellora|HERITAGE|ajanta ellora,ajanta and ellora
+Pune|CITY|pune
+Shirdi|SPIRITUAL|shirdi
+Rann of Kutch|DESERT|rann of kutch,kutch
+Gir|WILDLIFE|gir,gir national park
+Dwarka|SPIRITUAL|dwarka
+Somnath|SPIRITUAL|somnath
+Hampi|HERITAGE|hampi
+Coorg|HILLS|coorg,kodagu
+Mysore|HERITAGE|mysore,mysuru
+Bangalore|CITY|bangalore,bengaluru
+Gokarna|BEACH|gokarna
+Chikmagalur|HILLS|chikmagalur
+Ooty|HILLS|ooty
+Kodaikanal|HILLS|kodaikanal,kodai
+Pondicherry|BEACH|pondicherry,puducherry,pondy
+Mahabalipuram|HERITAGE|mahabalipuram
+Rameswaram|SPIRITUAL|rameswaram
+Madurai|SPIRITUAL|madurai
+Kanyakumari|BEACH|kanyakumari
+Tirupati|SPIRITUAL|tirupati
+Hyderabad|CITY|hyderabad
+Araku Valley|HILLS|araku,araku valley
+Andaman|BEACH|andaman,andamans,andaman islands,havelock
+Lakshadweep|BEACH|lakshadweep
+Darjeeling|HILLS|darjeeling
+Gangtok|HILLS|gangtok
+Sikkim|MOUNTAINS|sikkim
+Pelling|HILLS|pelling
+Shillong|HILLS|shillong
+Cherrapunji|HILLS|cherrapunji,sohra
+Meghalaya|HILLS|meghalaya
+Kaziranga|WILDLIFE|kaziranga
+Tawang|MOUNTAINS|tawang
+Puri|SPIRITUAL|puri
+Konark|HERITAGE|konark
+Sundarbans|WILDLIFE|sundarbans
+Kolkata|CITY|kolkata,calcutta
+Khajuraho|HERITAGE|khajuraho
+Pachmarhi|HILLS|pachmarhi
+Kanha|WILDLIFE|kanha
+Bandhavgarh|WILDLIFE|bandhavgarh
+Ujjain|SPIRITUAL|ujjain
+Bodh Gaya|SPIRITUAL|bodh gaya,bodhgaya
+Vaishno Devi|SPIRITUAL|vaishno devi
+Northeast India|MOUNTAINS|northeast,north east,the northeast
+Himachal|HILLS|himachal,himachal pradesh
+Uttarakhand|HILLS|uttarakhand
+Dubai|CITY|dubai
+Abu Dhabi|CITY|abu dhabi
+Singapore|CITY|singapore
+Malaysia|CITY|malaysia,kuala lumpur
+Thailand|BEACH|thailand
+Bangkok|CITY|bangkok
+Phuket|BEACH|phuket
+Krabi|BEACH|krabi
+Pattaya|BEACH|pattaya
+Bali|BEACH|bali
+Maldives|BEACH|maldives
+Sri Lanka|BEACH|sri lanka
+Nepal|MOUNTAINS|nepal,kathmandu
+Pokhara|MOUNTAINS|pokhara
+Bhutan|MOUNTAINS|bhutan,thimphu,paro
+Vietnam|CITY|vietnam
+Hanoi|CITY|hanoi
+Cambodia|HERITAGE|cambodia,siem reap
+Mauritius|BEACH|mauritius
+Seychelles|BEACH|seychelles
+Switzerland|SNOW|switzerland,swiss
+Paris|CITY|paris
+Europe|CITY|europe
+London|CITY|london
+Turkey|HERITAGE|turkey,istanbul
+Egypt|HERITAGE|egypt
+Japan|CITY|japan,tokyo
+Australia|CITY|australia
+New Zealand|MOUNTAINS|new zealand
+Greece|BEACH|greece,santorini
+Kazakhstan|MOUNTAINS|kazakhstan,almaty
+Baku|CITY|baku,azerbaijan

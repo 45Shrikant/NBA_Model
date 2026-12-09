@@ -1,0 +1,62 @@
+# canonical | surface variants (comma separated)
+beach|beaches,beach time,beach hopping,chilling on the beach
+scuba diving|scuba diving,scuba,diving
+snorkeling|snorkeling,snorkelling
+water sports|water sports,watersports
+parasailing|parasailing
+jet skiing|jet ski,jet skiing
+surfing|surfing
+kayaking|kayaking
+river rafting|river rafting,rafting,white water rafting
+trekking|trekking,treks,a trek
+hiking|hiking,hikes
+camping|camping
+paragliding|paragliding
+skiing|skiing
+snow activities|snow activities,playing in the snow,snow
+bungee jumping|bungee jumping,bungee
+zip lining|zip lining,ziplining
+rock climbing|rock climbing
+mountain biking|mountain biking,cycling
+bike trip|bike trip,bike ride,road trip on bikes
+road trip|road trip
+wildlife safari|wildlife safari,safari,jungle safari,tiger safari
+bird watching|bird watching,birding
+desert safari|desert safari,camel ride,dune bashing
+houseboat stay|houseboat ride,houseboat cruise
+backwater cruise|backwater cruise,backwaters
+boating|boating,boat ride,shikara ride
+cruise|cruise,a cruise
+sightseeing|sightseeing,local sightseeing,city tour
+heritage walks|heritage walks,heritage tours,monuments
+museums|museums,museum visits
+forts and palaces|forts and palaces,forts,palaces
+temple visits|temple visits,temples,darshan
+spiritual retreat|spiritual retreat,ashram stay
+yoga|yoga,yoga retreat
+meditation|meditation
+ayurveda|ayurveda,ayurvedic massage
+spa|spa,spa day,massages
+wellness|wellness,wellness retreat
+shopping|shopping,local markets,street shopping
+nightlife|nightlife,parties,clubbing,pubs
+food tours|food tours,local food,street food,food trail
+wine tasting|wine tasting,vineyards
+cooking class|cooking class
+photography|photography
+stargazing|stargazing
+nature walks|nature walks,nature trails
+waterfalls|waterfalls,waterfall visits
+tea gardens|tea gardens,tea estates,plantation tour
+hot air balloon|hot air balloon,balloon ride
+theme parks|theme parks,amusement parks,water park
+cable car|cable car,gondola ride
+toy train|toy train
+island hopping|island hopping
+fishing|fishing
+golf|golf
+festivals|festivals,local festivals,cultural shows
+village tours|village tours,village stay experience
+bonfire|bonfire,bonfire nights
+board games night|board games,game nights
+kids activities|kids activities,activities for kids

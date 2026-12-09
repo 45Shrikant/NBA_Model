@@ -1,0 +1,106 @@
+# MyYatra NLU + NBA dataset build configuration.
+# All sizes, probabilities and thresholds live here. Everything is seeded.
+seed: 42
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  review: data/review
+  resources: resources
+  docs: docs
+
+simulation:
+  n_conversations: 900
+  max_turns: 10
+  min_per_intent: 150          # single-message pool tops each intent up to this many (overall)
+  single_pool_extra_per_intent: 60  # extra standalone messages per intent on top of the top-up
+  max_resample_on_conflict: 25
+  # scenario type -> weight
+  scenarios:
+    standard: 0.30
+    rich_opener: 0.14
+    price_objection: 0.14
+    double_objection: 0.08
+    direct_human: 0.05
+    quick_booking: 0.10
+    vague_customer: 0.11
+    frustrated: 0.08
+  # sales style -> preference weights over ask actions (label is sampled from acceptable asks)
+  sales_styles:
+    budget_first:      {ASK_BUDGET: 5, ASK_TRAVEL_DATES: 2, ASK_DESTINATION_STYLE: 2, EXPLORE_MOTIVATION: 1, EXPLORE_ACTIVITIES: 1, EXPLORE_BONDING_ACTIVITIES: 1}
+    motivation_first:  {EXPLORE_MOTIVATION: 5, ASK_DESTINATION_STYLE: 2, ASK_BUDGET: 2, ASK_TRAVEL_DATES: 2, EXPLORE_ACTIVITIES: 2, EXPLORE_BONDING_ACTIVITIES: 2}
+    dates_first:       {ASK_TRAVEL_DATES: 5, ASK_BUDGET: 2, ASK_DESTINATION_STYLE: 2, EXPLORE_MOTIVATION: 1, EXPLORE_ACTIVITIES: 1, EXPLORE_BONDING_ACTIVITIES: 1}
+    destination_first: {ASK_DESTINATION_STYLE: 5, EXPLORE_ACTIVITIES: 3, EXPLORE_BONDING_ACTIVITIES: 3, ASK_BUDGET: 2, ASK_TRAVEL_DATES: 2, EXPLORE_MOTIVATION: 1}
+  sales_style_weights: {budget_first: 0.3, motivation_first: 0.25, dates_first: 0.2, destination_first: 0.25}
+  max_asks_per_action: 2        # one ask + one re-ask after a deflection, then move on
+  early_core_threshold: 3       # EXPLORE_MOTIVATION only while fewer than this many core slots are known
+  persona:
+    volunteer_multi_prob: [0.1, 0.6]   # range of P(customer volunteers extra slots in one message)
+    vague_prob: [0.05, 0.3]
+    price_sensitivity: [0.1, 0.9]
+    patience: [0.3, 1.0]
+    knows_destination_prob: 0.6
+    mentions_accommodation_prob: 0.35
+
+nba_labeler: rules              # rules | gemini
+gemini:
+  model: gemini-1.5-flash
+  max_calls: 300
+  cache_file: data/interim/gemini_nba_cache.json
+
+noise:
+  lowercase_all: 0.45
+  drop_final_punct: 0.5
+  typo: 0.18                    # per message, one keyboard-neighbour typo outside entities
+  typo_in_entities: 0.02        # rare typo inside an entity (span is re-anchored, value unchanged)
+  abbreviations: 0.35           # per eligible word
+  repeated_letters: 0.06
+  extra_spaces: 0.05
+  emoji: 0.06
+  filler_opener: 0.08
+
+validation:
+  near_dup_jaccard: 0.85        # token-set Jaccard at/above which two distinct messages are near-duplicates
+  near_dup_min_tokens: 4        # only messages with at least this many tokens are checked
+  near_dup_max_rate: 0.75       # fail if the share of checked messages with a near-duplicate exceeds this
+  min_no_slot_share: 0.15       # realism: share of customer messages without any extractable slot
+
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+report:
+  min_per_class: 100
+  review_sample_size: 200
+
+public_seeds:
+  max_per_source: 4000
+  template_min_tokens: 4
+  template_max_tokens: 30
+  template_max_placeholders: 3
+
+gpu:
+  zeroshot_model: MoritzLaurer/deberta-v3-base-zeroshot-v2.0
+  zeroshot_fallback: facebook/bart-large-mnli
+  zeroshot_min_score: 0.55
+  zeroshot_min_margin: 0.10
+  sentiment_model: cardiffnlp/twitter-roberta-base-sentiment-latest
+  sentiment_disagree_min_score: 0.80
+  paraphrase_model: humarin/chatgpt_paraphraser_on_T5_base
+  paraphrase_fallback: Vamsi/T5_Paraphrase_Paws
+  paraphrases_per_template: 4
+  embed_model: sentence-transformers/all-MiniLM-L6-v2
+  sim_min: 0.70
+  sim_max: 0.97
+  para_min_tokens: 3
+  para_max_tokens: 35
+  batch_size: 32
+
+small:                          # overrides for --small smoke runs
+  n_conversations: 40
+  min_per_intent: 20
+  single_pool_extra_per_intent: 5
+  review_sample_size: 40
+  max_per_source: 200

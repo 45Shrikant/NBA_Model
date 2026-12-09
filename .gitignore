@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.qodo/
+data/interim/gemini_nba_cache.json
+data/raw/hf_cache/

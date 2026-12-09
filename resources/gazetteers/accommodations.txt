@@ -1,0 +1,26 @@
+# canonical | surface variants (comma separated)
+5_STAR|5 star hotel,5-star hotel,five star hotel,5 star
+4_STAR|4 star hotel,4-star hotel,four star,4 star
+3_STAR|3 star hotel,3-star,three star hotel,3 star
+LUXURY_HOTEL|luxury hotel,luxury stay,premium hotel
+BUDGET_HOTEL|budget hotel,cheap hotel,basic hotel,budget stay
+RESORT|resort,a resort,good resort
+BEACH_RESORT|beach resort,beachside resort,sea facing resort
+POOL_VILLA|pool villa,villa with private pool,private pool villa
+VILLA|villa,private villa
+HOMESTAY|homestay,home stay,local homestay
+HOSTEL|hostel,backpacker hostel,dorm
+BOUTIQUE_HOTEL|boutique hotel,boutique stay
+HOUSEBOAT|houseboat,house boat
+CAMP|tents,camp,camping tents,luxury tents,swiss tents
+COTTAGE|cottage,wooden cottage
+TREEHOUSE|treehouse,tree house
+SERVICE_APARTMENT|service apartment,serviced apartment,apartment
+HERITAGE_HOTEL|heritage hotel,palace hotel,haveli
+WATER_VILLA|water villa,overwater villa
+FAMILY_SUITE|family suite,family room,connecting rooms
+GUEST_HOUSE|guest house,guesthouse
+JUNGLE_LODGE|jungle lodge,jungle resort
+BNB|bnb,b&b,bed and breakfast
+AIRBNB|airbnb
+ECO_STAY|eco stay,eco resort
