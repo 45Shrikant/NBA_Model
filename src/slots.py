@@ -315,8 +315,8 @@ def placeholders(template: str) -> list[str]:
     return PLACEHOLDER_RE.findall(template)
 
 
-QUALIFIER_RE = re.compile(r"(under|around|within|max|up to|upto|below|about|than|approx|roughly|limit)\s*$", re.I)
-DATE_PREP_RE = re.compile(r"(in|on|for|during|around|by|before|from|till|until|after|of|between|is|are|"
+QUALIFIER_RE = re.compile(r"\b(under|around|within|max|up to|upto|below|about|than|approx|roughly|limit)\s*$", re.I)
+DATE_PREP_RE = re.compile(r"\b(in|on|for|during|around|by|before|from|till|until|after|of|between|is|are|"
                           r"maybe|probably|thinking|planning|sometime|be|was|over)\s*$", re.I)
 
 
