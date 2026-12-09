@@ -154,7 +154,7 @@ def export_all(conv_rows: list[dict], single: list[dict], cfg: dict) -> dict:
     write_jsonl(out_dir / "single_messages.jsonl", kept_single)
 
     # text-level pool: conversation turns (split by conversation) + single messages
-    pool = [(r["split"], r, True) for r in conv_rows] + \
+    pool = [(r["split"], r, r.get("ner_ok", True)) for r in conv_rows] + \
            [(m["split"], m, m.get("ner_ok", True)) for m in kept_single]
     order = {"train": 0, "val": 1, "test": 2}
     pool.sort(key=lambda x: order[x[0]])  # a text seen in train is never kept in val/test

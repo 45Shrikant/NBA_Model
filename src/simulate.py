@@ -61,8 +61,25 @@ class Pools:
                     continue
                 if orig_len.get(p["orig_id"], 99) < g.get("para_min_orig_tokens", 4):
                     continue
-                self.para[p["pool"]].append({"id": p["id"], "template": p["template"], "intent": p["intent"],
-                                             "sentiment": p["sentiment"], "source": "paraphrase"})
+                entry = {"id": p["id"], "template": p["template"], "intent": p["intent"],
+                         "sentiment": p["sentiment"], "source": "paraphrase", "label_source": "template"}
+                pool = p["pool"]
+                if p["orig_id"].startswith("mn-"):
+                    # paraphrase of a mined public template: carry the original's weak label, not the
+                    # keyword label it was paraphrased with; drop it if the original was low-confidence.
+                    # Mined text may contain unannotated place names -> excluded from NER.
+                    entry["from_public"] = True
+                    if weak:
+                        w = weak.get(p["orig_id"][3:])
+                        if not w or not w["kept"]:
+                            continue
+                        entry["intent"] = w["label"]
+                        entry["label_source"] = "zero_shot"
+                    else:
+                        entry["label_source"] = "keyword_rules"
+                    entry["sentiment"] = "NEGATIVE" if entry["intent"] == "PACKAGE_OBJECTION" else "NEUTRAL"
+                    pool = f"intent:{entry['intent']}"
+                self.para[pool].append(entry)
 
     def pick(self, key: str, base: list, rng: random.Random) -> dict:
         if self.para.get(key) and rng.random() < PARAPHRASE_PROB:
@@ -124,6 +141,7 @@ class Generator:
                 e = self.pools.pick(key, entries, rng)
                 m = generate(e, values, rng, self.noise)
                 m["label_source_intent"] = e.get("label_source", "template")
+                m["ner_ok"] = e.get("source") != "public_seed" and not e.get("from_public")
                 k = norm_text(m["text"])
                 prev = self.registry.get(k)
                 if prev is None or (prev == (m["intent"], m["sentiment"]) and not require_new):
@@ -265,7 +283,7 @@ def simulate_conversation(i: int, cfg: dict, pools: Pools, gen: Generator, gemin
             "source": m["source"], "qa_flags": m["qa_flags"],
             # extra provenance columns
             "scenario": scenario, "sales_style": style, "nba_rule": rule, "label_source": label_src,
-            "template_id": m["template_id"], "noise": m["noise"],
+            "template_id": m["template_id"], "noise": m["noise"], "ner_ok": m["ner_ok"],
         })
         if st.package_shown and action in ("RECOMMEND_PACKAGE", "SHOW_ALTERNATIVE"):
             post_pkg += 1
@@ -293,7 +311,7 @@ def build_single_pool(cfg: dict, pools: Pools, gen: Generator, conv_rows: list[d
                    "sentiment": m["sentiment"], "entities": m["entities"], "travel_type": m["travel_type"],
                    "travel_motivation": m["travel_motivation"], "source": m["source"],
                    "label_source": m.get("label_source_intent", "template"),
-                   "ner_ok": m["source"] != "public_seed", "template_id": m["template_id"],
+                   "ner_ok": m["ner_ok"], "template_id": m["template_id"],
                    "noise": m["noise"], "qa_flags": m["qa_flags"]}
             out.append(rec)
     return out

@@ -38,3 +38,9 @@
 ## GPU smoke test (Colab T4, --limit 200)
 - All three scripts ran: zero-shot 110 kept / 90 low-confidence; 420 paraphrases for 200 templates; 14 confident sentiment disagreements.
 - Issue: paraphrases with sim 0.70-0.79 and of very short templates drifted in meaning ("good evening team" -> "The team had a great evening."). Fix: sim_min 0.80, skip templates < 4 tokens, and the same filter is re-applied at merge time.
+
+## GPU outputs merged (full Colab run)
+- Inputs: 18,063 zero-shot items (9,059 kept), 8,402 paraphrases (all sim >= 0.80), 4,429 sentiment checks (289 confident disagreements -> data/review/sentiment_disagreements.csv).
+- Fix before merging: paraphrases of mined public templates now take the zero-shot label of their source template (dropped if it was low-confidence) and are excluded from NER (unannotated place names).
+- Result (`--merge-gpu-outputs`): 900 conversations, 5,028 NBA turns, 1,057 single messages, 4,686 intent/sentiment rows, 4,281 NER rows; sources template 76.7% / paraphrase 19.7% / public_seed 3.6%; 0 validation errors; near-dup 4.6%; no class below 100.
+- Known issue: a few placeholder paraphrases read unnaturally ("I believe it is located near Rs 130k"); catch them in manual review.

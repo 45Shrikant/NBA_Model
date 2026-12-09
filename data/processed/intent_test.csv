@@ -2,324 +2,347 @@ text,label
 "family of 6 trip to a beach destination in october month, three nights, around 40k",TRIP_PLANNING
 srue,BOOKING_ENQUIRY
 hill station package  for five nights during eid holidays under 300k,PACKAGE_SEARCH
+This is a much more modern version of 300000 than we once used to say,PACKAGE_OBJECTION
 5 days 4 nights island getaway trip in december around 25k with my in-laws and kids,TRIP_PLANNING
-"much better, go ahead 👍",BOOKING_ENQUIRY
 with my in-laws and kids trip to bodh gaya during 15th august long weekend for 5d/4n,TRIP_PLANNING
 "houseboat cruise, and a airbnb where we can all stay together",ACTIVITY_ENQUIRY
-budget 100k,BUDGET_ENQUIRY
+rs 100k total,BUDGET_ENQUIRY
 "planning a trip to a pilgrimage place 5 of us, a family",TRIP_PLANNING
+hikes,ACTIVITY_ENQUIRY
 "thinking 27th jan, around 5 days 4 nights",DATE_ENQUIRY
 120k total for 5 days 4 nights in a pilgrimage place 🤔,BUDGET_ENQUIRY
-what is different in thks one,INFORMATION_REQUEST
+"hi sir, reviews of this hotel r bad",PACKAGE_OBJECTION
+could you please inform me about this package and let me know if i have any contact with an agent?,HUMAN_ASSISTANCE
 "need a one week trip start of April, budget within 120k, a group of 6 friends",TRIP_PLANNING
 a wildlife sanctuary with guesthouse,DESTINATION_SEARCH
+can someone call me to discuss ths,HUMAN_ASSISTANCE
 want to go somewhere in jan 19-26 for 5d,TRIP_PLANNING
 "the northeast, we love camping",DESTINATION_SEARCH
 "45000, with my wife",BUDGET_ENQUIRY
-that's doule our budget,PACKAGE_OBJECTION
-"looking to unwind for a few days, tat's the main reason",TRIP_PLANNING
-dates r not fixes yet,DATE_ENQUIRY
-we lik mountains,DESTINATION_SEARCH
-4 days 3 nights trip first week of October,DATE_ENQUIRY
-under 2 lakh but depends on the hotel,BUDGET_ENQUIRY
+"hey, any good packages right now",PACKAGE_SEARCH
+200k per person is wat we r plannkng on using,BUDGET_ENQUIRY
+"a laid back holiday, thinking sikkim for 4 days",TRIP_PLANNING
+activities for kids,ACTIVITY_ENQUIRY
+we are planning early october for three nights,DATE_ENQUIRY
+"ur websie is causing me trouble, could you provide information on the packages available?",PACKAGE_SEARCH
+a trip a group of 8 friends is set to be launched soon.,TRIP_PLANNING
+5 days,DATE_ENQUIRY
+we like skiing,ACTIVITY_ENQUIRY
+"thinking dec 17-24, aroubd 5 days",DATE_ENQUIRY
+170k for 5 days in Wayanad,BUDGET_ENQUIRY
 we want to go somewhree in october,TRIP_PLANNING
-mumbai probably,DESTINATION_SEARCH
-bonfire nights,ACTIVITY_ENQUIRY
-"around ₹15,000",BUDGET_ENQUIRY
-"in oct for nine nights, we like spa day",DATE_ENQUIRY
+The use of an international city would be appealing.,DESTINATION_SEARCH
+"in oct, 10 days",DATE_ENQUIRY
+15k total,BUDGET_ENQUIRY
+Expected it to be under 15k.,PACKAGE_OBJECTION
 "we love white water rafting, planning a trip in July",ACTIVITY_ENQUIRY
 "in July, four nights",DATE_ENQUIRY
-around 3 lakh but depends on the hotrl,BUDGET_ENQUIRY
-expeted it under 300k,PACKAGE_OBJECTION
-looking for a 5 days holiday,TRIP_PLANNING
-we are planning nov for 4 nights,DATE_ENQUIRY
-"historical places, alone",DESTINATION_SEARCH
-"a cruise, in november would be good",ACTIVITY_ENQUIRY
-keep  it within 130k pls,BUDGET_ENQUIRY
+our  budget is 300k,BUDGET_ENQUIRY
+4 nights has found that the price is too high.,PACKAGE_OBJECTION
+work has been crazy lately. Agra for 5 days 4 nights maybe,TRIP_PLANNING
+mostly paragliding,ACTIVITY_ENQUIRY
+"in nov for 4 nights, we likw paragliding",DATE_ENQUIRY
+budget 130k,BUDGET_ENQUIRY
 "this one works, plese proceed",BOOKING_ENQUIRY
 "i want to book a 14 days 13 nights a place with forts and history trip during diwali, Rs 25k with my office friends",BOOKING_ENQUIRY
+sre,BOOKING_ENQUIRY
 "hey, hi, we are my family (7 people), want vietnam for 10d under Rs 75k 🤔",TRIP_PLANNING
-"not sure, everyone lies different things",ACTIVITY_ENQUIRY
-"on 15 apr for 9 nights, we like beaches",DATE_ENQUIRY
-"rs 75k is all we have, anything cheaper?",PACKAGE_OBJECTION
-we want to visit mahabaleshwar alone,DESTINATION_SEARCH
-our budvet is Rs 180k,BUDGET_ENQUIRY
-"want to do smthng adventurous, thinking mahabaleshwar for six days",TRIP_PLANNING
-on may 10 for 6 days,DATE_ENQUIRY
-what is the cancellation policy 🙏,INFORMATION_REQUEST
+"chilling on the beach, and a beachside resort where we can all stay together",ACTIVITY_ENQUIRY
+probably 15 april and 10 days 🤔,DATE_ENQUIRY
+10 days has found tha the price is too high.,PACKAGE_OBJECTION
+"great, fianlize this one",BOOKING_ENQUIRY
+"on May 10, five nights",DATE_ENQUIRY
+"Mahabaleshwar, we lov shikara ride",DESTINATION_SEARCH
+what is a sensible budget to have,BUDGET_ENQUIRY
+180k per person but depends on the hotel,BUDGET_ENQUIRY
+is  it a treehouse,ACCOMMODATION_ENQUIRY
 "want to book a pilgrimage place for 8 days 7 nights start of February, budget under 190k, send a quote",BOOKING_ENQUIRY
-can you share the day wise itinerary 🤔,INFORMATION_REQUEST
+is airport pickup included 🤔,INFORMATION_REQUEST
 trip me and my fiance sometime soon,TRIP_PLANNING
 "around 350000, we want to go during winter break",BUDGET_ENQUIRY
-"hey, paragliding would be fun for all of us",ACTIVITY_ENQUIRY
-around winter break,DATE_ENQUIRY
+"hey, my partner wants paragliding",ACTIVITY_ENQUIRY
 "around winter holidays, three nights",DATE_ENQUIRY
 does it include plantation tour,ACTIVITY_ENQUIRY
 "petfect, let's book it",BOOKING_ENQUIRY
 looking for jungle destination in 19 to 26 october,DESTINATION_SEARCH
-is there a human i can talk to,HUMAN_ASSISTANCE
+Is there a support phone number available?,HUMAN_ASSISTANCE
 "6d trip my wife and me, budget around 130k",TRIP_PLANNING
 "boating for everyone, budget rs 130k 🙏",ACTIVITY_ENQUIRY
-looking  for the desert,DESTINATION_SEARCH
-"hey, want some adrealine, that's the main reason",TRIP_PLANNING
-heritage tours and sme ashram stay,ACTIVITY_ENQUIRY
-around summer holidays,DATE_ENQUIRY
-"Rs. 30,000, with my wife, kids and parents",BUDGET_ENQUIRY
+"hey, Can you givs a day's itinerary?",INFORMATION_REQUEST
+Is it viable to employ in December month as an alternative?,DATE_ENQUIRY
+"nothing specific, just a hopiday",TRIP_PLANNING
+"why do you need to konw that, show me packages",PACKAGE_SEARCH
+"hey, the desert for 4 nights",DESTINATION_SEARCH
+"hi, 30k's business depends on the hotel it hosts.",BUDGET_ENQUIRY
+"around summer holidays, 5 days 4 nights, me, my wife and three kifs",DATE_ENQUIRY
 planning a trip to Jaipur me and 5 friends,TRIP_PLANNING
 max 160000 for all of us,BUDGET_ENQUIRY
 mostly bungee,ACTIVITY_ENQUIRY
-sometime arund holi,DATE_ENQUIRY
-dles it include kids activities,ACTIVITY_ENQUIRY
-let me talk to someond,HUMAN_ASSISTANCE
+seven days,DATE_ENQUIRY
+does activities for kids exist or is it a separate thing?,ACTIVITY_ENQUIRY
+"hi, ok boo it for holi",BOOKING_ENQUIRY
+"just want a vacation, it's our anniversary",TRIP_PLANNING
 35-45k for 5d/4n in dharamshala,BUDGET_ENQUIRY
 balloon ride and some bonfire nights,ACTIVITY_ENQUIRY
 prkbably early February and five days,DATE_ENQUIRY
 "dear team, waited so long for a reply, show me packages",PACKAGE_SEARCH
-"max ₹3,00,000 for all of us",BUDGET_ENQUIRY
-"it's a pilgrimage for  my parents, maybe 18th to 21st February",TRIP_PLANNING
-"bungee jumping for everyone, budget 300k total",ACTIVITY_ENQUIRY
-we are planning 18 to 21 february for 3 days,DATE_ENQUIRY
-what activities are covered 🤔,ACTIVITY_ENQUIRY
-we want to visit darjeeling with the gang,DESTINATION_SEARCH
-80k but depends on the hotel,BUDGET_ENQUIRY
-three nights trip coming week,DATE_ENQUIRY
+we want to visit a desert destination with my family,DESTINATION_SEARCH
+"aound ₹3,00,000",BUDGET_ENQUIRY
+"hii, looking for hill station",DESTINATION_SEARCH
+around 80 thousand but deends on the hotel,BUDGET_ENQUIRY
+"about 3 nights, dates not fixed",DATE_ENQUIRY
+"next week for 3 nights, budget around Rs 80k",DATE_ENQUIRY
 "just want a vacation, looking for an adventure trip",TRIP_PLANNING
-we enjoy tiger safari,ACTIVITY_ENQUIRY
-"hello, we r planning jun for 2 nights",DATE_ENQUIRY
-"hello team, waited so long for a reply, show me packages",PACKAGE_SEARCH
-we want to visit Singapore with the gang,DESTINATION_SEARCH
-we r planning October month for 8 days,DATE_ENQUIRY
-bdget 45k per person,BUDGET_ENQUIRY
-can you keep it under 35k,BUDGET_ENQUIRY
-"nice, send me the quotation 😍",BOOKING_ENQUIRY
+keep it within Rs 70k pls,BUDGET_ENQUIRY
+3d trip in June month,DATE_ENQUIRY
+"rock climbing, and we want hostel",ACTIVITY_ENQUIRY
+are meals included 🙏,INFORMATION_REQUEST
+The presence of a city break would be benefidial,DESTINATION_SEARCH
+"hi sir, when is the best time to go?",DATE_ENQUIRY
+water park,ACTIVITY_ENQUIRY
+"not sure when, deoends on leave",DATE_ENQUIRY
+somewhere around 45k i tyink,BUDGET_ENQUIRY
+"hi, too short, we wantd 8d/7n",PACKAGE_OBJECTION
 looking for island getaway first week of May,DESTINATION_SEARCH
-"first week of May for five nights, we like kayaking",DATE_ENQUIRY
-"max 50,000 for all of us",BUDGET_ENQUIRY
-"this one is betger, let's book",BOOKING_ENQUIRY
+What r the cheapest dates,DATE_ENQUIRY
+we can go up to 50k,BUDGET_ENQUIRY
+"thinking beginning of may, around 6 days",DATE_ENQUIRY
 "need a quotation for puri, 13 nights, in 15th to 21st May, 55-65k",BOOKING_ENQUIRY
 ok bool it for 15 to 21 may,BOOKING_ENQUIRY
 hey theer,GREETING
-we want to go somewhere late April,TRIP_PLANNING
-"kids want to see the monuments, that's the main reason",TRIP_PLANNING
-hot air balloon and some bonfire,ACTIVITY_ENQUIRY
-sometime around late April,DATE_ENQUIRY
-kep  it within 60000 pls,BUDGET_ENQUIRY
-late april for 8d,DATE_ENQUIRY
-a big city would be nice,DESTINATION_SEARCH
-"hey, haven't thought about the budget",BUDGET_ENQUIRY
-"five nights in dubai undef ₹65,000",BUDGET_ENQUIRY
-"in oct 3-6, 6 days",DATE_ENQUIRY
+"we want to visit kovalam 7 of  us, all friends",DESTINATION_SEARCH
+"late April, eight days",DATE_ENQUIRY
+something like balloon ride for the group,ACTIVITY_ENQUIRY
+"budget ₹60,000",BUDGET_ENQUIRY
+Can you explzin the policy of cancellation,INFORMATION_REQUEST
+"we aimed for water villa, but this one is not the case",PACKAGE_OBJECTION
+under 65k is wat we r planning on using.,BUDGET_ENQUIRY
+"hi, a city break with cheap hotel",DESTINATION_SEARCH
+we like paragliding,ACTIVITY_ENQUIRY
+"in 3rd to 6th October for six days, budget around 65000",DATE_ENQUIRY
+"great, we will tkae it",BOOKING_ENQUIRY
 "hi, we are with my wife, want jungle destination for 3 nights under ₹4,00,000",TRIP_PLANNING
 "a trek, on 16th dec would be good",ACTIVITY_ENQUIRY
-can we ulgrade to treehouse,ACCOMMODATION_ENQUIRY
+which hltel is it,ACCOMMODATION_ENQUIRY
 "looks good, how do i blok",BOOKING_ENQUIRY
-we want  to visit Rameswaram with my boyfriend,DESTINATION_SEARCH
-probably last week of September and 1 week,DATE_ENQUIRY
-something like birding for the group,ACTIVITY_ENQUIRY
-"maybe around 80k, can stretch a bit",BUDGET_ENQUIRY
-what packages do  u have,PACKAGE_SEARCH
-we want to go somewhere on 22 mar,TRIP_PLANNING
-want to visit temples,TRIP_PLANNING
-"hey, 5d/4n",DATE_ENQUIRY
-"camping, on 22nd mar would be good",ACTIVITY_ENQUIRY
-"hey, keep it within 5,00,000 pls",BUDGET_ENQUIRY
-"expected it under 5,00,000",PACKAGE_OBJECTION
+wat would be a reasonable budget?,BUDGET_ENQUIRY
+"temple town, my girlfriend and I",DESTINATION_SEARCH
+just trll me the packages you have,PACKAGE_SEARCH
+80k and we prefe jungle lodge,BUDGET_ENQUIRY
+Is there a phone number for support available,HUMAN_ASSISTANCE
+any Bangkok packages on March 22,PACKAGE_SEARCH
+max 500k coul potentially be a bit more flexible,BUDGET_ENQUIRY
+probably 22nd march and 5d/4n,DATE_ENQUIRY
 "planning Ladakh in March month for 4d, budget 15 thousand",TRIP_PLANNING
 hey ther,GREETING
-golf in somnath,ACTIVITY_ENQUIRY
-keep it within 120k pls,BUDGET_ENQUIRY
-"coming weekend, 5 days 4 nights",DATE_ENQUIRY
+jist exploring options,TRIP_PLANNING
+"maybe Rs 120k, can stretch a bit",BUDGET_ENQUIRY
+a pilgrimage place would be a good  fit,DESTINATION_SEARCH
+probably coming weekend and 4 nights,DATE_ENQUIRY
+"we wanted airbnb, this is not that",PACKAGE_OBJECTION
 "hi, tdip with budget 50,000 6 of us, a family",TRIP_PLANNING
-"about 6 days, dates not fixed",DATE_ENQUIRY
-hii just show packages for any dates,PACKAGE_SEARCH
-my partner wants clubbing,ACTIVITY_ENQUIRY
-this is too expebsive for us,PACKAGE_OBJECTION
+last week of march,DATE_ENQUIRY
+"you are the travel agent, you suggest",DESTINATION_SEARCH
+porbably last week of March and 6D/5N,DATE_ENQUIRY
+"pubs, and a airbnb where we can all stay together",ACTIVITY_ENQUIRY
+"we have nothing but under 50k, is there anything cheaper that you can recommend?",PACKAGE_OBJECTION
 hii 3d andamans trip during Independence Day weekend around 500000 with my office friend,TRIP_PLANNING
 "hi, we are 4 of us, all friends, want shirdi for 5 days 4 nights under 1 lakh",TRIP_PLANNING
 "safari, and a houseboat where we can all stay together",ACTIVITY_ENQUIRY
 in october for 5 days,DATE_ENQUIRY
 want to go somewhere during independence day weekend for a long weekend,TRIP_PLANNING
-max 200k for all of us,BUDGET_ENQUIRY
+keep it within 200k pls,BUDGET_ENQUIRY
 houseboat ride in Thailand,ACTIVITY_ENQUIRY
-"hello, is airport picku included",INFORMATION_REQUEST
-is it a budget stay,ACCOMMODATION_ENQUIRY
+is airport picku included,INFORMATION_REQUEST
 thinking of Maldives for six days,DESTINATION_SEARCH
 in mar for five nights,DATE_ENQUIRY
 "6d/5n in maldives under 20,000",BUDGET_ENQUIRY
 "great, we wll take it 😍",BOOKING_ENQUIRY
-do you have packages for kovalam,PACKAGE_SEARCH
-"depends on wyat u show, budget is flexible",BUDGET_ENQUIRY
-celebrating my promotion,TRIP_PLANNING
-10 days 9 nights in august month in kovalam 🤔,DATE_ENQUIRY
-thiw doesn't include city tour,PACKAGE_OBJECTION
-roomx look small in the photos,PACKAGE_OBJECTION
-thinikng of travelling somewhere,TRIP_PLANNING
+what kind of  packages do u have?,PACKAGE_SEARCH
+thinking of kovalam,DESTINATION_SEARCH
+mostly sightseeing,ACTIVITY_ENQUIRY
+"in august, 10 days",DATE_ENQUIRY
+"₹2,00,000 but depends on the hotel",BUDGET_ENQUIRY
+"hello team, We aimed for ten days bcz it was too brief.",PACKAGE_OBJECTION
+The reviews of this hotel are not up to par,PACKAGE_OBJECTION
+"hi, Which place is perfect for me to go on a holiday?",DESTINATION_SEARCH
+thinking of temple town,DESTINATION_SEARCH
+we like trekking,ACTIVITY_ENQUIRY
+well work has bene crazy lately,TRIP_PLANNING
+"thinking end of august,  around 10d",DATE_ENQUIRY
+we are conisdering using under 70k.,BUDGET_ENQUIRY
 thinking of kasol for 2 days,DESTINATION_SEARCH
-500000 tota,BUDGET_ENQUIRY
-"on 20th apr for a weekend, we like museums 🙏",DATE_ENQUIRY
-"we said Rs. 5,00,000, this is way moe",PACKAGE_OBJECTION
-wat is different in this one 🤔,INFORMATION_REQUEST
-ok book it for 20 april,BOOKING_ENQUIRY
+dates regarding two days r not fixde,DATE_ENQUIRY
+"maybe 500000, can stretch a bit",BUDGET_ENQUIRY
+"museum visits, on 20 apr would be good",ACTIVITY_ENQUIRY
+"₹5,00,000 is all we have, anything cheaper?",PACKAGE_OBJECTION
 "need a quotation for northeast, 2 nights, in December, ₹1,70,000",BOOKING_ENQUIRY
 "hello, anyone there 🙏",GREETING
 "just want a vacation, need to  escape the daily grind",TRIP_PLANNING
+25k is what we have in mind,BUDGET_ENQUIRY
+"island getaway, me and my partner",DESTINATION_SEARCH
+"hi, smthng like village tours for the group",ACTIVITY_ENQUIRY
 "need some rest and quiet time, want a 6 days trip",TRIP_PLANNING
-hills probably,DESTINATION_SEARCH
-in 17th to 21st june for 6d/5n,DATE_ENQUIRY
-2 lakh for five nights in somewhere in the hills,BUDGET_ENQUIRY
-"hii somewhere around 15,000 i think",BUDGET_ENQUIRY
-"kids want to see the monuments, travelling me and 4 friends",TRIP_PLANNING
-we r thinking jungle destination,DESTINATION_SEARCH
-water sports and some cultural shows,ACTIVITY_ENQUIRY
-we r plannibg holi for 4d,DATE_ENQUIRY
-that's double our budget 😤,PACKAGE_OBJECTION
+hills is wat we r conidering,DESTINATION_SEARCH
+under 2 lakh for 6d in a hill station,BUDGET_ENQUIRY
+"in 17 to 21 june for 6 days 5 nights, we like treks 🤔",DATE_ENQUIRY
+not sure about activities 🙏,ACTIVITY_ENQUIRY
+We r conidering the possibility of jungle destination,DESTINATION_SEARCH
+whar is a sensible budget to have,BUDGET_ENQUIRY
+around 15k could potentizlly be a bit more flexible.,BUDGET_ENQUIRY
+we enjy festivals,ACTIVITY_ENQUIRY
 "wiyh my boyfriend, Amritsar, in jan, within 65k",TRIP_PLANNING
-"sir, in January month for 6 days 5 nights",DATE_ENQUIRY
-can you do it for less 😒,PACKAGE_OBJECTION
-need a kazakhstan package with my college friends,PACKAGE_SEARCH
+Whta fun activities can we have together?,ACTIVITY_ENQUIRY
+nature walks in Amritsar,ACTIVITY_ENQUIRY
+6d/5n in january in amritsar,DATE_ENQUIRY
+price is too much for 5 nights,PACKAGE_OBJECTION
+Expected it to be under 65k,PACKAGE_OBJECTION
+"dear team, any Kazakhstan packages during dussehra",PACKAGE_SEARCH
 "we want to go during dussehra, duration not sure",DATE_ENQUIRY
-we just want to relax,TRIP_PLANNING
-we  enjoy tea gardens,ACTIVITY_ENQUIRY
-around 15000,BUDGET_ENQUIRY
-expected it under Rs 15k,PACKAGE_OBJECTION
+around 15k,BUDGET_ENQUIRY
+"expected it under ₹15,000",PACKAGE_OBJECTION
 "tried calling twice, nobody picked up. need a tdip planned",TRIP_PLANNING
-we want to go somewhere on 26 september,TRIP_PLANNING
-"too many questions, connedt me to someone",HUMAN_ASSISTANCE
+"utilizing want to cover the main attractions, u can plan a vacation.",TRIP_PLANNING
+museum visits in gangtok,ACTIVITY_ENQUIRY
+on 26 sept for 6 days,DATE_ENQUIRY
+"3,50,000 is the amount we r willing to spend",BUDGET_ENQUIRY
+wat is diffrent in this one,INFORMATION_REQUEST
 "hello! planning hills late april with snow activities, twelve days, 190k",TRIP_PLANNING
-this is too exoensive for us,PACKAGE_OBJECTION
+twelve days is overrated on price.,PACKAGE_OBJECTION
 "planning a snow destination in jun 7-11 for two days, budget 60k",TRIP_PLANNING
-"tried calling twice, nobody picked up. need a trip planned 🙄",TRIP_PLANNING
-we want to go somewhere start of October,TRIP_PLANNING
-"dear team, we are planning first week of October for 6d",DATE_ENQUIRY
-"the mountains, alone 🤔",DESTINATION_SEARCH
-"around 75k, we want to go 1st week of oct",BUDGET_ENQUIRY
+thinking of somewhere in the mountains,DESTINATION_SEARCH
+"dear team, beginning of october for 6d",DATE_ENQUIRY
+fishing in somewhere in the mountains,ACTIVITY_ENQUIRY
+ugh just show me somd packages,PACKAGE_SEARCH
+"around 75k, we want to go beginning of october",BUDGET_ENQUIRY
+is it viable to employ in may month as an alternative?,DATE_ENQUIRY
+ok book it for may,BOOKING_ENQUIRY
 ready to book an island start of september 3 days under rs 75k 😊,BOOKING_ENQUIRY
-"work has been crazy lately, so planning a trip",TRIP_PLANNING
-160k and we prefer private pool villa,BUDGET_ENQUIRY
-"start of october, 4 days",DATE_ENQUIRY
-"mainly because need some peace of mind, something spiritual",TRIP_PLANNING
-in 14-18 sept for 6d/5n,DATE_ENQUIRY
-max 180k for all of us,BUDGET_ENQUIRY
+"in case u're looking for a vacation, office is killing me, need a vacation is the ideal choice",TRIP_PLANNING
+datrs are not fixed yet,DATE_ENQUIRY
+hikes and som scuba diving,ACTIVITY_ENQUIRY
+4d trip beginning of october,DATE_ENQUIRY
+"keep it within 1,80,000 pls",BUDGET_ENQUIRY
+we enjoy bungee,ACTIVITY_ENQUIRY
+"need some peace of mind, something spiritual",TRIP_PLANNING
+"in 14th to 18th September, 6 days",DATE_ENQUIRY
 "hi, trip with budget 10-20k me, my wife and two kids",TRIP_PLANNING
 "Northeast India, we love bonfire",DESTINATION_SEARCH
 "sir, on 2 june, 6D/5N",DATE_ENQUIRY
-"20 thousand is all we have, anything cheapr",PACKAGE_OBJECTION
+Expected it to be undrr Rs 20k.,PACKAGE_OBJECTION
 "i want to book a 2 nights kedarnath trip in 15th to 19th November, INR 500000 a group of 5 friends",BOOKING_ENQUIRY
-"perfect, let's book it 👍",BOOKING_ENQUIRY
-hyman agent pls 🤔,HUMAN_ASSISTANCE
-need help with a vacatio,TRIP_PLANNING
-just checking wat is possbile,TRIP_PLANNING
-snow activities for sure,ACTIVITY_ENQUIRY
-6D/5N trip first week of April,DATE_ENQUIRY
-"Rs. 45,000 is what we have in mijd",BUDGET_ENQUIRY
-"hi, can we do it in october end instead",DATE_ENQUIRY
-"hey, this  doesn't include playing in the snow",PACKAGE_OBJECTION
-"kids want to see the monuments, thinking island getaway for 10 days",TRIP_PLANNING
-1st week of apr for 10d/9n,DATE_ENQUIRY
-mostly local food,ACTIVITY_ENQUIRY
-180k per person is wat we have in mind,BUDGET_ENQUIRY
-revews of this hotel are bad,PACKAGE_OBJECTION
+hii does it include flights,INFORMATION_REQUEST
+"nice, sebd me the quotation 👍",BOOKING_ENQUIRY
+i want to speak to someone 🙏,HUMAN_ASSISTANCE
+lakshadweep beginning of april with famiyl,DESTINATION_SEARCH
+"snow for everyone, budget within 45k",ACTIVITY_ENQUIRY
+"beginning of april, 5 nights, with my in-laws and kids",DATE_ENQUIRY
+"Our intention was to use palace hotel, but this is not the answer",PACKAGE_OBJECTION
+wat is different in tis one,INFORMATION_REQUEST
+"planning a trip a friends trip, 7 ppl",TRIP_PLANNING
+an island,DESTINATION_SEARCH
+our budget is within 180k,BUDGET_ENQUIRY
+"hello, want to explore the culture and history, budget around rs 180k",TRIP_PLANNING
+What are the least expensive dates to consider?,DATE_ENQUIRY
+probably early April and 10 days 9 nights,DATE_ENQUIRY
 thinking of singapore for 6d 🤔,DESTINATION_SEARCH
-"Rs. 40,000 total",BUDGET_ENQUIRY
-6 days 5 nights trip in november,DATE_ENQUIRY
-ok book it for november,BOOKING_ENQUIRY
-"we  want to visit a tropical island 6 of us, all friends",DESTINATION_SEARCH
-"darshan, and a local homestay where we can all stya together",ACTIVITY_ENQUIRY
-"on 23rd January for 3D/2N, budget around Rs 65k",DATE_ENQUIRY
-not suitable for kisd 😤,PACKAGE_OBJECTION
+we are limited to 40k budget.,BUDGET_ENQUIRY
+we are planning November for six days,DATE_ENQUIRY
+hii the hotel looks very basi,PACKAGE_OBJECTION
+looking for island getaway 🙏,DESTINATION_SEARCH
+"hello, mostly sightseeing is the primary cause",TRIP_PLANNING
+pls have someone call me in the evening,HUMAN_ASSISTANCE
 "need a 5d trip during kids summer break, budget 350k total, with my wife, kids and parents",TRIP_PLANNING
-"hello team, can I just talk to someone",HUMAN_ASSISTANCE
-planning a  trip me and 4 friends,TRIP_PLANNING
-road trip for suer,ACTIVITY_ENQUIRY
-"on february 22 for 10 days, we liks local markets",DATE_ENQUIRY
-expected it under rs 60k,PACKAGE_OBJECTION
-just fel like travelling,TRIP_PLANNING
-"Rs. 1,70,000 is wat we have in  mind",BUDGET_ENQUIRY
-"snowy place, my family (4 people)",DESTINATION_SEARCH
-probabl new year and five days,DATE_ENQUIRY
-"need to escape the daily grind, so planning a trip",TRIP_PLANNING
-hii we like hot air balloon,ACTIVITY_ENQUIRY
-40k per person for 1 week in somewhere in the hlils,BUDGET_ENQUIRY
-hii when is the best time to go,DATE_ENQUIRY
-"in jan for a week, we like museum visits",DATE_ENQUIRY
+what would u recommend?,DESTINATION_SEARCH
+"food trail, and a houseboat where we can all stay together",ACTIVITY_ENQUIRY
+"utilizing burnt out from work, you can plan a vacation.",TRIP_PLANNING
+"on 22 february, 10 days 9 nights",DATE_ENQUIRY
+who can I czll for this,HUMAN_ASSISTANCE
+"sir, you  tell me, what's good these days",DESTINATION_SEARCH
+what would you recokmend,DESTINATION_SEARCH
+Is it possible for me to go to ur office?,HUMAN_ASSISTANCE
+something like a hill station,DESTINATION_SEARCH
+Anything is acceptable for activties,ACTIVITY_ENQUIRY
+can you inform me of the packages that you have,PACKAGE_SEARCH
+need to escape the daily grind,TRIP_PLANNING
+7d in jan in hill station,DATE_ENQUIRY
+our budget is around 40k,BUDGET_ENQUIRY
 "with my wife, kids and parents trip to a place with forts and history in apr 7-11 for four nights 🙏",TRIP_PLANNING
 "monuments, in apr 7-11 would be good",ACTIVITY_ENQUIRY
+around rs 30k,BUDGET_ENQUIRY
 ok book it for 7-11 apr,BOOKING_ENQUIRY
-we  want to go somewhere in 15 to 18 may,TRIP_PLANNING
+Planning a journey through need to escape the daily grind.,TRIP_PLANNING
 "the mountains, my wire and me",DESTINATION_SEARCH
 "140k total, with my husband",BUDGET_ENQUIRY
 "forts, in 15th to 18th May would be good",ACTIVITY_ENQUIRY
 "hey, in 15-18 may for 2 days, we like forts and palaces",DATE_ENQUIRY
 "hello!  planning a city break in 20th to 27th July with watersports, 6D/5N, 65 thousand",TRIP_PLANNING
-"sir, does  it include watersports",ACTIVITY_ENQUIRY
-ok book it for 20 to 27 july,BOOKING_ENQUIRY
+"sir, what activities r covered",ACTIVITY_ENQUIRY
+Is it feasible to upgrade to cottage?,ACCOMMODATION_ENQUIRY
 "hi sir, need a 6d trip on 28 august, budget 60,000, just the two of us",TRIP_PLANNING
-mountain biking woyld be fun for all of us,ACTIVITY_ENQUIRY
-ok boo it for 28 august,BOOKING_ENQUIRY
-"please call me, watn to plan a trip",HUMAN_ASSISTANCE
+wat would you recommend,DESTINATION_SEARCH
+"hello team, kids love mountain biking",ACTIVITY_ENQUIRY
+can we upgrade to houseboat,ACCOMMODATION_ENQUIRY
+can we upgrade to bed and breakfast,ACCOMMODATION_ENQUIRY
+need to talk to a trave expert,HUMAN_ASSISTANCE
 "we love kayaking, planing a trip in April",ACTIVITY_ENQUIRY
-somewhere around Rs 70k i think,BUDGET_ENQUIRY
-"in apr for 7 days,  we like camping",DATE_ENQUIRY
-"cstly yaar, any discount",PACKAGE_OBJECTION
-can we do it in 18-23 nov insted,DATE_ENQUIRY
+70 thousand is what we have in mind,BUDGET_ENQUIRY
+7d trip in apr,DATE_ENQUIRY
+"70k total is all we hvae, anything cheaper",PACKAGE_OBJECTION
 trip with my wife sometime soon 🤔,TRIP_PLANNING
-"heyy, too many questions, connect me to someone",HUMAN_ASSISTANCE
 "we  lov photography, planning a trip this weekend",ACTIVITY_ENQUIRY
 "want to explore the culture and history, budget around 1,10,000",TRIP_PLANNING
 10 days this weekend in a heritage place,DATE_ENQUIRY
 sufe,BOOKING_ENQUIRY
 "hi, hi, we are me and 5 friends, want Himachal for 5d under Rs 60k",TRIP_PLANNING
-my partner wants toy train,ACTIVITY_ENQUIRY
-"on 24th nov for five days, budget around 60000",DATE_ENQUIRY
+anything is acceptabel for activities,ACTIVITY_ENQUIRY
+"toy train, and a a resort where we can all stay together",ACTIVITY_ENQUIRY
+on november 24 for five days,DATE_ENQUIRY
 thinking of backwaters for 2d,DESTINATION_SEARCH
 balloon ride,ACTIVITY_ENQUIRY
 on 13th April for 2 days,DATE_ENQUIRY
-wat would be a reasonable budget?,BUDGET_ENQUIRY
-"maybe 70-80k, can stretch a bit",BUDGET_ENQUIRY
-"we wsnted a backwater destination, why this place",PACKAGE_OBJECTION
-"this one is better, let's boko",BOOKING_ENQUIRY
+"hi, what would be a reasonable budget?",BUDGET_ENQUIRY
+"maybe 80k per person, can stretch a bit",BUDGET_ENQUIRY
 "want to book a hill station for 5d in july month, budget 50 thousand, send a quote",BOOKING_ENQUIRY
 "love it, what are the nest steps",BOOKING_ENQUIRY
 "we wanr to go to Jim Corbett for 2d, budget 30k",TRIP_PLANNING
 "hey, i want to talk to a real agnt pls 🤔",HUMAN_ASSISTANCE
 lookign for somewhere with beaches in 11 to 15 april,DESTINATION_SEARCH
 "hi sir, in apr 11-15 for 14 days 13 nights",DATE_ENQUIRY
-village tours and some yoga,ACTIVITY_ENQUIRY
-around 55k but depends on the hotel,BUDGET_ENQUIRY
+anything is fne for activities,ACTIVITY_ENQUIRY
+yoga,ACTIVITY_ENQUIRY
 "need a 5d/4n trip in jan, budget 1 lakhs, me and my partner",TRIP_PLANNING
-zip lining would be fun for all of us,ACTIVITY_ENQUIRY
-ok book it for jan,BOOKING_ENQUIRY
+zip lining and a hikes evening,ACTIVITY_ENQUIRY
 "me, my wife and two kds trip end of July",TRIP_PLANNING
 smthng like pelling,DESTINATION_SEARCH
 "in july end, 7d",DATE_ENQUIRY
 "chilling on the beach, and a premium hotel where we can all stay together",ACTIVITY_ENQUIRY
-"hello, need help with a vacation",TRIP_PLANNING
-jsut exploring options 🙏,TRIP_PLANNING
-"zip lining,  and we want family room",ACTIVITY_ENQUIRY
-keep it wuthin Rs 120k pls,BUDGET_ENQUIRY
-jst felt like travelling,TRIP_PLANNING
-"hello team, in apr for 10 days",DATE_ENQUIRY
-thsi is too expensive for us,PACKAGE_OBJECTION
-thinking of Mysore,DESTINATION_SEARCH
-"hi, golf, 1st week of jan would be  good",ACTIVITY_ENQUIRY
-"sir, we are planning beginning of january for 6d",DATE_ENQUIRY
-"keep it witbin ₹45,000 pls",BUDGET_ENQUIRY
-expected it under 45000,PACKAGE_OBJECTION
+hmm we hvaen't planned anything yet 🙏,TRIP_PLANNING
+we  lik a heritage place,DESTINATION_SEARCH
+max 120000 for all of us,BUDGET_ENQUIRY
+dviing for  sure,ACTIVITY_ENQUIRY
+"in april, 10d/9n",DATE_ENQUIRY
+"dear team, i want to speak to someone",HUMAN_ASSISTANCE
+"5 of us, a family: Planning to go on an adevnture",TRIP_PLANNING
+"hi, kids want to see the monuments is the primary cause. 🙏",TRIP_PLANNING
+we like a heritage place,DESTINATION_SEARCH
+"we want to go start of january, duration not sure",DATE_ENQUIRY
+6 days trip 1st week of jan,DATE_ENQUIRY
+we can go up to rs 45k,BUDGET_ENQUIRY
+"hello tema, this one works, pls proceed",BOOKING_ENQUIRY
 thinking  of bangalore for 4d,DESTINATION_SEARCH
-mainly because we are adventure junkies,TRIP_PLANNING
-keep it within 75k pls,BUDGET_ENQUIRY
-dates are not fixex yet,DATE_ENQUIRY
-we are planning march for 4 days 🙏,DATE_ENQUIRY
-is it a water villa,ACCOMMODATION_ENQUIRY
-"this one works, plaese proceed",BOOKING_ENQUIRY
-i want to speak to someonr,HUMAN_ASSISTANCE
+"honestly, looking for an adventure trip",TRIP_PLANNING
+75k per person for 4d in Bangalore 🙏,BUDGET_ENQUIRY
+"thinking march, around 4d/3n",DATE_ENQUIRY
+Does the airport duty-free include pickup service 🤔,INFORMATION_REQUEST
 "hi, trip with budget INR 170000 a solo trip",TRIP_PLANNING
 probably july 12 and 11 nights,DATE_ENQUIRY
-somewhere with snow would be nice,DESTINATION_SEARCH
-expected it under 170k,PACKAGE_OBJECTION
-any cherrapunji packages last week of september,PACKAGE_SEARCH
-"hii thinking last week of september, around 6 days",DATE_ENQUIRY
-6d in Cherrapunji under 250000,BUDGET_ENQUIRY
+gulmarg,DESTINATION_SEARCH
+that's  dpuble our budget,PACKAGE_OBJECTION
+"ok this worsk, send the quote",BOOKING_ENQUIRY
+family of 6 trip to sohra in sept end for six days,TRIP_PLANNING
+Please explain the reason for having my budget and provide alternative choices 😤,BUDGET_ENQUIRY
+"white water rafting, and a houseboat where we can all stay together",ACTIVITY_ENQUIRY
 ok book it for end of september,BOOKING_ENQUIRY
 "we want to go to Himachal for five days, budget 25-35k",TRIP_PLANNING
 "kayaking, and we want eco stay",ACTIVITY_ENQUIRY
@@ -328,283 +351,299 @@ probably march and 5d,DATE_ENQUIRY
 a tropical island with home stay,DESTINATION_SEARCH
 "hii INR 100000, with my office  friends",BUDGET_ENQUIRY
 "in 4th to 7th October, 7 days 6 nights",DATE_ENQUIRY
-expectsd it  under Rs 100k 😕,PACKAGE_OBJECTION
+Is breakfast offred in this establishment?,INFORMATION_REQUEST
 we like backwaters,ACTIVITY_ENQUIRY
-well looking for an adventure trip,TRIP_PLANNING
-"in November month, three days",DATE_ENQUIRY
-inr 55000 for a long weekend in rishikesh,BUDGET_ENQUIRY
-we want  to visit a backwater destination a group of 5 friends,DESTINATION_SEARCH
-we are palnning 1st week of sept for 4D/3N,DATE_ENQUIRY
-what activities do  u sggest,ACTIVITY_ENQUIRY
-snorkelling and a heritage walks evening,ACTIVITY_ENQUIRY
-25k total total,BUDGET_ENQUIRY
-can we upgrade to heritage hotel,ACCOMMODATION_ENQUIRY
+well we r adventure junkies,TRIP_PLANNING
+in November for 3d,DATE_ENQUIRY
+"rs. 55,000 but depends on the hotel",BUDGET_ENQUIRY
+lolking for a getaway,TRIP_PLANNING
+"sir, can u provide some suggestions for activities?",ACTIVITY_ENQUIRY
+"tihnking 1st week of sept, around three nights",DATE_ENQUIRY
+4 days in backwaters undre rs 25k,BUDGET_ENQUIRY
+this doesn't include snorkeling,PACKAGE_OBJECTION
 "planning the mountains on 24 dec for weekend, budget 2 lakh",TRIP_PLANNING
 "too short, we wanged 2d/1n",PACKAGE_OBJECTION
-probably april and 5 nights,DATE_ENQUIRY
-"around 140k, we want to go in April",BUDGET_ENQUIRY
+"it's a pilgrimage for my parents, so planning a trip",TRIP_PLANNING
+"in April month, 6 days",DATE_ENQUIRY
+an international city woud be a good  fit 😊,DESTINATION_SEARCH
+"hii around 140000, we want to go in apr",BUDGET_ENQUIRY
 "hi, we are with my office friends, want rameswaram for 6 days undsr 60,000",TRIP_PLANNING
-"sir, meditation and a island hoppin evening",ACTIVITY_ENQUIRY
+"sir, my partner wants meditatiob",ACTIVITY_ENQUIRY
 "aorund new year, 6d/5n",DATE_ENQUIRY
-tbat's double our budget,PACKAGE_OBJECTION
-we want to  visit a place with forts and history with my wife,DESTINATION_SEARCH
-mostly board games 🙏,ACTIVITY_ENQUIRY
+maybe historical places,DESTINATION_SEARCH
+datws are not fixed yet,DATE_ENQUIRY
+we enjoy game nights,ACTIVITY_ENQUIRY
+"under 15k, my girltriend and I",BUDGET_ENQUIRY
+"muc better, go ahead ✨",BOOKING_ENQUIRY
 "hi, trip with budget ₹5,00,000 my faimly (7 ppl)",TRIP_PLANNING
 "meditation, and  we want eco stay",ACTIVITY_ENQUIRY
 "thinking first week of October, around four days",DATE_ENQUIRY
-"we wanted Gir, why this place",PACKAGE_OBJECTION
+"max 500k is all we have, anything cheaper",PACKAGE_OBJECTION
 "hi, we are by myself, want rajasthan for 3 days under 2,00,000",TRIP_PLANNING
 paragliding in rajasthan,ACTIVITY_ENQUIRY
 "sir, we r planning first week of april for a long weekend",DATE_ENQUIRY
 want to go somewhere in jun for 14 days 13 nights,TRIP_PLANNING
-"Rs. 1,30,000 total",BUDGET_ENQUIRY
-"hello team, we like a pilgrimage place",DESTINATION_SEARCH
-"much better, go aheaf",BOOKING_ENQUIRY
-we want to visit a desert destination me and my fiance,DESTINATION_SEARCH
-"activities don't magter, just send the plan",ACTIVITY_ENQUIRY
-we like sightseeing,ACTIVITY_ENQUIRY
-"on march 17, 3 days, with my wire",DATE_ENQUIRY
-our budget is 35-45k 🤔,BUDGET_ENQUIRY
-can we do it first week of May instead,DATE_ENQUIRY
-we want to go somewhere on 25 jun,TRIP_PLANNING
-a week on 25 jun in city of lakes,DATE_ENQUIRY
-our burget is 350k 🤔,BUDGET_ENQUIRY
-tnis doesn't include hiking,PACKAGE_OBJECTION
+I believe it is located near Rs 130k.,BUDGET_ENQUIRY
+"a pilgrimage place, we love backwater cruise",DESTINATION_SEARCH
+this is a much more modern  version of max 130k than we once used to say.,PACKAGE_OBJECTION
+can a person handle this,HUMAN_ASSISTANCE
+"with my wife, kids and parents: planning to go on an adventure",TRIP_PLANNING
+a heritage place would be a gkod fit,DESTINATION_SEARCH
+"dear team, keep it within 350000 pls",BUDGET_ENQUIRY
+my partner wants snorkelling,ACTIVITY_ENQUIRY
+"hi, we r plwnning 25th jun for 7d/6n",DATE_ENQUIRY
 want to go  somewhere beginning of january for 10d,TRIP_PLANNING
-our budget is 30k per person,BUDGET_ENQUIRY
+noooo idea where to go,DESTINATION_SEARCH
+max 30k is what we have in mind,BUDGET_ENQUIRY
 thinking of tawang for 4d,DESTINATION_SEARCH
 celebrating our retirement. we like a cruise 🙏,TRIP_PLANNING
-budget under 40k,BUDGET_ENQUIRY
-three nights coming weekend in Tawang,DATE_ENQUIRY
+somewhere aroun 40000 i think,BUDGET_ENQUIRY
+which dates r cheaper,DATE_ENQUIRY
+"this weekend, 4 days",DATE_ENQUIRY
+is it feasible to upgrade to house boat?,ACCOMMODATION_ENQUIRY
+what do u suggest 🤔,DESTINATION_SEARCH
+"honestly, smthng calm and relaxing 🙏",TRIP_PLANNING
+"around ₹80,000",BUDGET_ENQUIRY
+"coming weekend, 12 days 11 nights",DATE_ENQUIRY
+"yes this is fine, proceed 🙏",BOOKING_ENQUIRY
 "ready to book Pokhara in 1-8 Aug 14D/13N under ₹20,000",BOOKING_ENQUIRY
-in jun 8-13 for 6 days 5 nights,DATE_ENQUIRY
-we like somewhere in the mountains,DESTINATION_SEARCH
-budegt not decided,BUDGET_ENQUIRY
-"30,000 but depends on the hotel",BUDGET_ENQUIRY
-"dear team, looks good, how do I book",BOOKING_ENQUIRY
+30k per person but depends on the hotel,BUDGET_ENQUIRY
+probably 8th to 13th june and 6d/5n,DATE_ENQUIRY
+somewhere in the mountains would be an excellent addition to the collection,DESTINATION_SEARCH
+can we upgrae to jungle resort,ACCOMMODATION_ENQUIRY
 "me and my fiance, dwarka, in 12 to 17 may, rs 180k",TRIP_PLANNING
 in may 12-17 for 2 days,DATE_ENQUIRY
-"dear team, way over budget",PACKAGE_OBJECTION
-"yess this is fine, procee",BOOKING_ENQUIRY
+is breakfast incluedd in this,INFORMATION_REQUEST
+"hi sir, this one works, pls proceed",BOOKING_ENQUIRY
 planninb a trip,TRIP_PLANNING
 "too much work pressure, need to get away, so planning a trip",TRIP_PLANNING
-max 1L for all of us,BUDGET_ENQUIRY
+"dear team, somewhere around 100000 i think",BUDGET_ENQUIRY
+mostly bonfkre nights,ACTIVITY_ENQUIRY
+"thinking sept, around six nights",DATE_ENQUIRY
 "sir, hi, we are bunch of friends, want a heritage place for 4 days under rs 70k",TRIP_PLANNING
 "on 20 aug for 4 days, budget around 70k",DATE_ENQUIRY
 "this one worms, please proceed",BOOKING_ENQUIRY
 "hi, trip with budget 80k per person 8 of us, all friends",TRIP_PLANNING
-massages in valley of flowers,ACTIVITY_ENQUIRY
-on 5 mar for 5 days,DATE_ENQUIRY
-"hiii sir, way ovre budget",PACKAGE_OBJECTION
-we want to visit historical places with my husband,DESTINATION_SEARCH
+Can you provide some suggestions for actovities,ACTIVITY_ENQUIRY
+maybe mountains,DESTINATION_SEARCH
+"hi, parasailing is an enjoyable experience for everyone.",ACTIVITY_ENQUIRY
+"on 5 march, 5D/4N",DATE_ENQUIRY
+we want to visit a heritage place my wife and me,DESTINATION_SEARCH
 mostly museum visits,ACTIVITY_ENQUIRY
-"something calm and relaxing, that's the main reason",TRIP_PLANNING
-12d trip in may,DATE_ENQUIRY
-our budget is INR 20000,BUDGET_ENQUIRY
-itinerary is too hectoc for us,PACKAGE_OBJECTION
-"with my wife, kids and parents trip to the desert in december for 5 days",TRIP_PLANNING
-"hi sir, maybe around 15 thousand, can stretdh a bit",BUDGET_ENQUIRY
+"honestly, just want to chilk",TRIP_PLANNING
+"in may month, twelve days",DATE_ENQUIRY
+Rs 20k but depends on the hotel,BUDGET_ENQUIRY
+"Yaar is expensive, but you can still avail of any discount",PACKAGE_OBJECTION
+we want to visit the desert with my family,DESTINATION_SEARCH
+our budget is under 15k,BUDGET_ENQUIRY
+"about four nights, dates not fixed",DATE_ENQUIRY
+four nights trip in december month,DATE_ENQUIRY
+does it include wellness,ACTIVITY_ENQUIRY
+ok booo it for december,BOOKING_ENQUIRY
 "we love jet ski, planning a trip in 9th to 13th January",ACTIVITY_ENQUIRY
 6 days in 9th to 13th January in Araku Valley,DATE_ENQUIRY
-"dear team, 250k total total 🙏",BUDGET_ENQUIRY
-price is too much for 6D/5N 🙄,PACKAGE_OBJECTION
-price is too much for 6d,PACKAGE_OBJECTION
-"hii tried capling twice, nobody picked up. need a trip planned",TRIP_PLANNING
+2.5L is the amount we are willing to spend,BUDGET_ENQUIRY
+expected it uder 250k,PACKAGE_OBJECTION
+"dar team, your website is confusing, just tell me the packages",PACKAGE_SEARCH
 "6 days 5 nights trip family of 4, budget around ₹70,000",TRIP_PLANNING
-something like rock climbing for the group,ACTIVITY_ENQUIRY
+"in september month, 6 days 5 nights",DATE_ENQUIRY
 "we wamt to go to maldives for 6 days in a cottage, budget around 35 thousand",TRIP_PLANNING
 "in mar 9-12, five nights, a solo trip",DATE_ENQUIRY
-need a hill station package with my wife,PACKAGE_SEARCH
-probably jul end and 4d/3n,DATE_ENQUIRY
-proce is too much for 4d,PACKAGE_OBJECTION
-"planning mysuru in 11-18 dec, around 500000",TRIP_PLANNING
-"hii in 11th to 18th December for 3 days 2 nights, we like amusement parks 🙏",DATE_ENQUIRY
-tjinking of backwaters,DESTINATION_SEARCH
-within 45k is what we have in mind,BUDGET_ENQUIRY
-local foos and some balloon ride,ACTIVITY_ENQUIRY
-in august for 3 nights,DATE_ENQUIRY
-"we said 35-45k, this is way more",PACKAGE_OBJECTION
+need a a hill station package my wife and me,PACKAGE_SEARCH
+20k is wat we have in mind,BUDGET_ENQUIRY
+probably late July and three nights,DATE_ENQUIRY
+where should i go for a holiday 🙏,DESTINATION_SEARCH
+hsven't thought about the budget,BUDGET_ENQUIRY
+"around 500k, we wan to go in 11-18 Dec",BUDGET_ENQUIRY
+"Mysore, we love water park",DESTINATION_SEARCH
+"in 11-18 Dec for 3D/2N, budget around Rs 500k",DATE_ENQUIRY
+in august month is the destination we want to go to.,TRIP_PLANNING
+"45,000 total",BUDGET_ENQUIRY
+hii when is the best time to go,DATE_ENQUIRY
+we prefer backwaters,DESTINATION_SEARCH
+"in aug, 4 days",DATE_ENQUIRY
+way over buget 😤,PACKAGE_OBJECTION
+4d is overrated on price,PACKAGE_OBJECTION
 hrlp me plan smthng,TRIP_PLANNING
-wat do you suggets,DESTINATION_SEARCH
-"thinking start of september, around a long weekend",DATE_ENQUIRY
-museums for sure,ACTIVITY_ENQUIRY
-somewhere around rs 180k i think 🙏,BUDGET_ENQUIRY
-"trip a friends trip, 3 people sometime soon",TRIP_PLANNING
-tiger safari for sure,ACTIVITY_ENQUIRY
-we can go up to 170k,BUDGET_ENQUIRY
-well want to explore the culture and history 🤔,TRIP_PLANNING
+"depends on what u  show, budget is flexible",BUDGET_ENQUIRY
+dates are not fided yet,DATE_ENQUIRY
+"₹1,80,000 is what we are planning on using.",BUDGET_ENQUIRY
+manali is what we are considering,DESTINATION_SEARCH
+"thinking beginning of september, around two nights",DATE_ENQUIRY
+planning a trip wigh my college friends,TRIP_PLANNING
+egypt probably,DESTINATION_SEARCH
+parasailing,ACTIVITY_ENQUIRY
+"hi sir, 6 days does not establish any fixed datse",DATE_ENQUIRY
+"hello  team, probably puja holidays and 6d/5n",DATE_ENQUIRY
 "want to book darjeeling for a long weekend in mar, budget around 40k, send a quote",BOOKING_ENQUIRY
 panning a trip to Mahabaleshwar me and 6 friends,TRIP_PLANNING
 we enjoy snorkelling,ACTIVITY_ENQUIRY
 "hii in july for 14d, we lije snorkelling",DATE_ENQUIRY
-haevn't thought about the budget,BUDGET_ENQUIRY
-"around 30,000",BUDGET_ENQUIRY
-"we said within 30k, this is way more",PACKAGE_OBJECTION
-something like meghalaya,DESTINATION_SEARCH
-"thinking end of March, around 2 days",DATE_ENQUIRY
-cable car,ACTIVITY_ENQUIRY
-somewhere around Rs 130k i think,BUDGET_ENQUIRY
-hi i have a query,GREETING
-olly tell me my alarms,GREETING
-evenig,GREETING
-"hello, is this MyYatra",GREETING
-"how r u doing, ai",GREETING
-"hii, is someone available to cyat",GREETING
-it's nice to see you,GREETING
-god evening team,GREETING
-"hello, are u online 🙏",GREETING
-good mornijg,GREETING
-"hi, saw your ad on instagram",GREETING
-hello wat r you up to,GREETING
-excited to plan our first trip togethe,TRIP_PLANNING
-help me plan an itinerary for Maldives,TRIP_PLANNING
-can you help me pla a trip to spiti valley,TRIP_PLANNING
-excifed to plan our first trip together,TRIP_PLANNING
-"hi, want to go on a trip with the  gang soon",TRIP_PLANNING
-want to take a vacation with my parents and kids,TRIP_PLANNING
-we want to go somewhere for 3 days,TRIP_PLANNING
-"we are planning a vacation me, my wife and three kids",TRIP_PLANNING
-planning a family holiday ths year,TRIP_PLANNING
-need a holiday plan solo for four nights,TRIP_PLANNING
-nedd  a holiday plan with my family for 3 days,TRIP_PLANNING
-need a holiday plan only me for 2 days,TRIP_PLANNING
-which destinations are good in jan,DESTINATION_SEARCH
-"which is better, puducherry or somewhere else",DESTINATION_SEARCH
-tell me where should i go in world tour and which places are most important,DESTINATION_SEARCH
-"in portland, wat things r there to do",DESTINATION_SEARCH
-"yes, i am in the planning stages and could use some help finding some places to go in town",DESTINATION_SEARCH
-"thinking about Mauritius, is it nice",DESTINATION_SEARCH
-where can we go for theme parks,DESTINATION_SEARCH
-I'm looking for a place to go in the east.,DESTINATION_SEARCH
-we are looking for snowy place,DESTINATION_SEARCH
-what is there to  do besides drink in germany,DESTINATION_SEARCH
-which place is best for surfing,DESTINATION_SEARCH
+"maybe rs. 30,000, can strtch a bit",BUDGET_ENQUIRY
+"we said Rs. 30,000, this is way more",PACKAGE_OBJECTION
+Culd u please connect me with an agent,HUMAN_ASSISTANCE
+"hey, we wanr to go somewhere",TRIP_PLANNING
+"hey, in mar end for two days",DATE_ENQUIRY
+not sure about the bufget yet,BUDGET_ENQUIRY
+"maybe max 130k, can stretch a bit",BUDGET_ENQUIRY
+itinerary is too hecric for us,PACKAGE_OBJECTION
+Is breakfast part of the package?,INFORMATION_REQUEST
+hey guys,GREETING
+hi 🙏,GREETING
+hi! how are you doinh?,GREETING
+"hello, r you doing alright",GREETING
+hi good afternoon,GREETING
+greetings,GREETING
+"hi there, are you currently online? 🤔",GREETING
+Hi! How are you doing,GREETING
+hi olly how are u,GREETING
+hello madam,GREETING
+hi! how are you doin?,GREETING
+"Hi there, how are u?",GREETING
+"we need a break, planning a trip in February",TRIP_PLANNING
+"dear team, we need a break, planning a trip in 14-17 Sept",TRIP_PLANNING
+we are planning a vacation with my husband,TRIP_PLANNING
+"helloo, Seeking assistance with planning for start of May, seek help!",TRIP_PLANNING
+"wanted to plan a holiday, can you guide",TRIP_PLANNING
+want to taie a vacation solo,TRIP_PLANNING
+Hoping for a pleasant trip with by myself,TRIP_PLANNING
+want to plan a journey? want to slow down for a bit,TRIP_PLANNING
+"Seeking assistance with planning for October 5, seek help!",TRIP_PLANNING
+"want to go on a trip 8 of us, a family soon",TRIP_PLANNING
+"hi, wante to plan a holiday, can u guide",TRIP_PLANNING
+need help planning a trip with my boyfriend 🙏,TRIP_PLANNING
+"can you suggest any worthwhile destinations under ₹25,000",DESTINATION_SEARCH
+is there a taxi service available between the hotel and museum,DESTINATION_SEARCH
 kindly suggest good places in india,DESTINATION_SEARCH
-what are your best selling pakcages,PACKAGE_SEARCH
-packages for mountains,PACKAGE_SEARCH
-pls share shillong packages,PACKAGE_SEARCH
-package optiona pls,PACKAGE_SEARCH
-share the best packages pls,PACKAGE_SEARCH
-can u show me what packages you have,PACKAGE_SEARCH
-looking for all inclusvie packages under 65000,PACKAGE_SEARCH
+which place is best for houseboat ride,DESTINATION_SEARCH
+"sir, we are lookig for mountains",DESTINATION_SEARCH
+"dear team, where do people usually go during christmas",DESTINATION_SEARCH
+please give me directions to a Rajasthan near me,DESTINATION_SEARCH
+which destinations are good in may 17-23,DESTINATION_SEARCH
+i'm on a tight schsdule for this year and would appreciate some suggestions for my next vacation spot,DESTINATION_SEARCH
+best places to visit jusg the two of us,DESTINATION_SEARCH
+what are good places for solo,DESTINATION_SEARCH
+destination ideas for 10th to 14th January pls,DESTINATION_SEARCH
+show me options,PACKAGE_SEARCH
+"show me packages, that's all i want",PACKAGE_SEARCH
+package for sgimla early march for 5 nights,PACKAGE_SEARCH
+"packages under 4,00,000",PACKAGE_SEARCH
+May I see what packages you have,PACKAGE_SEARCH
+"packages under ₹60,000",PACKAGE_SEARCH
+do you have Japan packages with flights included,PACKAGE_SEARCH
+syow me options,PACKAGE_SEARCH
+wat packages do you have for winter holidays,PACKAGE_SEARCH
 do you have pcakages for dubai,PACKAGE_SEARCH
-any group packages a family trip for 3 🤔,PACKAGE_SEARCH
-pwckage for seychelles sometime next month for 2 days,PACKAGE_SEARCH
-pls share Rishikesh packages,PACKAGE_SEARCH
-kindly share package details for dubai,PACKAGE_SEARCH
-what packages do u have for summer vacation,PACKAGE_SEARCH
-hii any four days packages to Shirdi,PACKAGE_SEARCH
-packages under 55k,PACKAGE_SEARCH
-we can spend 25000,BUDGET_ENQUIRY
-how much roughly for with my college friends,BUDGET_ENQUIRY
-approx cost for 10 days 🤔,BUDGET_ENQUIRY
-"Yes, as long as it's in the same price range.",BUDGET_ENQUIRY
-Is there smthng in the cheap price range?,BUDGET_ENQUIRY
-is Rs 200k enough for uttarakhand,BUDGET_ENQUIRY
-price per person,BUDGET_ENQUIRY
-any price range is fine. but if you can see if there is one that has 4 stars,BUDGET_ENQUIRY
-"hi sir, we can sepnd 40,000",BUDGET_ENQUIRY
-budget,BUDGET_ENQUIRY
-"Yesss, that would be perfect! Wgat's the price of one ticket",BUDGET_ENQUIRY
-what's the cheapest option you have,BUDGET_ENQUIRY
-first week of March works best for us,DATE_ENQUIRY
-kids have holidays 1st week of dec,DATE_ENQUIRY
-will it be too hot in last week of May,DATE_ENQUIRY
-only 5 days leave from office,DATE_ENQUIRY
-when is the best season for bonfire,DATE_ENQUIRY
-in may works best for us,DATE_ENQUIRY
-for a week,DATE_ENQUIRY
-is 24th february peak season 🙏,DATE_ENQUIRY
-we can trave only on september 13,DATE_ENQUIRY
-wat is the best time to visit spiti valley,DATE_ENQUIRY
-"hi, how many days are enough for Abu Dhabi",DATE_ENQUIRY
-how many days are enough for Meghalaya,DATE_ENQUIRY
-what's going on in leh,ACTIVITY_ENQUIRY
-what activities are there in Vaishno Devi 🙏,ACTIVITY_ENQUIRY
-does madjrai have houseboat cruise,ACTIVITY_ENQUIRY
-we wnat bungee jumping and plantation tour,ACTIVITY_ENQUIRY
-what can we do for four nights in gir,ACTIVITY_ENQUIRY
-fun things to do a group of 3 friends,ACTIVITY_ENQUIRY
-"I think I can find a restaurant on my own, but can u tell me if there r any museums",ACTIVITY_ENQUIRY
-mostly interested in camping,ACTIVITY_ENQUIRY
-"hii snorkelling and good food, that's it",ACTIVITY_ENQUIRY
-"hey, any  good wellness retreat near dwarka",ACTIVITY_ENQUIRY
-can we do food trail there,ACTIVITY_ENQUIRY
-can we do sightseeing tere,ACTIVITY_ENQUIRY
-"is it a good hotel, reviews",ACCOMMODATION_ENQUIRY
-"are the rooms clean, last time we had a bad experience",ACCOMMODATION_ENQUIRY
-we want to stay in a sea facing resort for 5 nights,ACCOMMODATION_ENQUIRY
-is it a jungle lodge,ACCOMMODATION_ENQUIRY
-"dear team, is it a pool villa",ACCOMMODATION_ENQUIRY
+could someone share the vietnam packages with me?,PACKAGE_SEARCH
+do u have a package with jungle lodge,PACKAGE_SEARCH
+Is it a Firs Class ticket?,BUDGET_ENQUIRY
+could i get the proce of that train pls 🤔,BUDGET_ENQUIRY
+our budget is around 1.5l,BUDGET_ENQUIRY
+is it possible to utilize inr 110000 with this functionality,BUDGET_ENQUIRY
+No thx. What is the price for tha train,BUDGET_ENQUIRY
+"is this ticket only for one passenger? also, is it economy or business class?",BUDGET_ENQUIRY
+price rnge for resort in srinagar,BUDGET_ENQUIRY
+"Yes, three economy tickets. 🤔",BUDGET_ENQUIRY
+"hey, what is the cost of sri lanka trip during summer vacation",BUDGET_ENQUIRY
+"sir, budget is flexible, around 90,000",BUDGET_ENQUIRY
+can we do it within 300k,BUDGET_ENQUIRY
+within 180k is all that we need,BUDGET_ENQUIRY
+when is the best season for parasailing,DATE_ENQUIRY
+how many days are enough for Switzerland,DATE_ENQUIRY
+"dear team, No, not yet. I just rly need to know the travel time for now.",DATE_ENQUIRY
+Which month is sutiable for bali?,DATE_ENQUIRY
+we want to go in new years eve 🙏,DATE_ENQUIRY
+which month is good for Vietnam 🤔,DATE_ENQUIRY
+I would appreciate it if you could inform my bank about my upcoming trip to Uruguay between January and August,DATE_ENQUIRY
+when is the best season for yoga,DATE_ENQUIRY
+is January month a good time for almaty,DATE_ENQUIRY
+how many dzys are enough for pondy,DATE_ENQUIRY
+hii Whe is the appropriate time to switch to paro?,DATE_ENQUIRY
+"no, not yet. i just really need to know the travel time for now.",DATE_ENQUIRY
+hii we like river rafting,ACTIVITY_ENQUIRY
+what's included in sightseeing,ACTIVITY_ENQUIRY
+what are some of the most entertaining tourist destinations in boston?,ACTIVITY_ENQUIRY
+pls search for local events 🙏,ACTIVITY_ENQUIRY
+Do you have any ideas for an attraction in the center that I could check out?,ACTIVITY_ENQUIRY
+what is there to do in the evenings,ACTIVITY_ENQUIRY
+wat sorts of entertainment are offered in Chicago?,ACTIVITY_ENQUIRY
+are there any on 21st oct events happening at the moment?,ACTIVITY_ENQUIRY
+fun things to do with my office friends,ACTIVITY_ENQUIRY
+"I'm looking for an option to visit a museum in the east, which could be enticing",ACTIVITY_ENQUIRY
+is parasailing safe for young adults to use?,ACTIVITY_ENQUIRY
+can you add jet skiing to the plna,ACTIVITY_ENQUIRY
+any 3-star under 190k,ACCOMMODATION_ENQUIRY
+"no, i am not a huge fan of that hotel. do you have anything else?",ACCOMMODATION_ENQUIRY
+"dear team, Can you suggest a hotel in St. Louis near the arch that I can stay at between March 2nd and 5th?",ACCOMMODATION_ENQUIRY
+mountain view rooms available,ACCOMMODATION_ENQUIRY
+rooms for solo? 🤔,ACCOMMODATION_ENQUIRY
+can we upgrade to budget hotel,ACCOMMODATION_ENQUIRY
+stay should be basic hotel,ACCOMMODATION_ENQUIRY
+is the service apartment pet friendly,ACCOMMODATION_ENQUIRY
+A 2-star hoel with free wifi is fine.,ACCOMMODATION_ENQUIRY
+do u have 3 star hotel options,ACCOMMODATION_ENQUIRY
+prefer dorm,ACCOMMODATION_ENQUIRY
+"r the rooms clean, last time we had a bad experience 🙏",ACCOMMODATION_ENQUIRY
+"we prefr guest house,  nothing fancy",ACCOMMODATION_ENQUIRY
+I'm on the lookout for a hotel room in that area.,ACCOMMODATION_ENQUIRY
+"hello, Could you please try any other hotel in the same range",ACCOMMODATION_ENQUIRY
+great i'm also looking for a place to stay in the expensive price range with free parking.,ACCOMMODATION_ENQUIRY
+i am seeking a hotel that offers accommodations similar to boardinghouses and doesn't require internet access,ACCOMMODATION_ENQUIRY
 can you share hotel pics,ACCOMMODATION_ENQUIRY
-stay options in kedarnath?,ACCOMMODATION_ENQUIRY
-"Yes, I'd like a place to stay, too, pls.",ACCOMMODATION_ENQUIRY
-do you have eco stay options,ACCOMMODATION_ENQUIRY
-wat kind of stay is included,ACCOMMODATION_ENQUIRY
-"any airbnb under 30,000",ACCOMMODATION_ENQUIRY
+"hii i'm aware that the hotel is great, but i would like to know more about its weather during march 7th.  can you provide any information?",ACCOMMODATION_ENQUIRY
+"is it a good hotel, reviews",ACCOMMODATION_ENQUIRY
+I am looming for an expensive place in the centre area with free wifi,ACCOMMODATION_ENQUIRY
+"Yes, I'd like a hotel in the same area.",ACCOMMODATION_ENQUIRY
+what's the check in time,ACCOMMODATION_ENQUIRY
+we want to stay in a local homestay for 5D/4N,ACCOMMODATION_ENQUIRY
+"Hello, I am looking for a place to stay with free wifi.",ACCOMMODATION_ENQUIRY
 is breakfast included in the hotel,ACCOMMODATION_ENQUIRY
-"is it a glod hotel, reviews",ACCOMMODATION_ENQUIRY
-"is it a good hotel, refiews?",ACCOMMODATION_ENQUIRY
-rooms for my girlfriend and i?,ACCOMMODATION_ENQUIRY
-can u share hotel pisc,ACCOMMODATION_ENQUIRY
-can we upgrad to houseboat,ACCOMMODATION_ENQUIRY
-"thx for  the help with the museum, hotel and taxi. i don't need anything else. goodbye.",ACCOMMODATION_ENQUIRY
-can you find me a decent hotel in denver,ACCOMMODATION_ENQUIRY
-we wat a a resort 🙏,ACCOMMODATION_ENQUIRY
-I would also like a hotel in the area,ACCOMMODATION_ENQUIRY
-"we prefer tree house, nothing fancy",ACCOMMODATION_ENQUIRY
-eco resort pls,ACCOMMODATION_ENQUIRY
-how far is the hofel from the city,ACCOMMODATION_ENQUIRY
-can we upgrade to wooden cottage,ACCOMMODATION_ENQUIRY
-"hi, i need a room, can you help?",ACCOMMODATION_ENQUIRY
-"dear team, perfect! i need help finding a hotel there now.",ACCOMMODATION_ENQUIRY
-"yes, i would like to stay in the west  please",ACCOMMODATION_ENQUIRY
-Can u get me three rooms in a hotel? I have a pet rabbit.,ACCOMMODATION_ENQUIRY
-"done, book it",BOOKING_ENQUIRY
-okay that will work. i need to bokk it for 7 people.,BOOKING_ENQUIRY
-pls proceed with the booking,BOOKING_ENQUIRY
-Yes please book one for 6 people and 4 nights starting from tuesday. Can I please have the reference number? Thank you for your help,BOOKING_ENQUIRY
-we will take it,BOOKING_ENQUIRY
-kindly block the dates in 16 to 22 march,BOOKING_ENQUIRY
+"i am in a city and need 2 rooms to  share, but the hotel does allow pet free room. can you help me?",ACCOMMODATION_ENQUIRY
+how do I book,BOOKING_ENQUIRY
+I am looking to book it for 3 nights,BOOKING_ENQUIRY
+the 5:52 will be fine. please book it for fve people,BOOKING_ENQUIRY
+alright let's do it,BOOKING_ENQUIRY
 "we like it, wat next",BOOKING_ENQUIRY
-i want to book a train from stansted airport to cambridge please,BOOKING_ENQUIRY
-sjre,BOOKING_ENQUIRY
-book pune for early march,BOOKING_ENQUIRY
-plsss share payment details,BOOKING_ENQUIRY
-book me a car rental between january 1st to january 3rd in denver colorado and id prefer a ford,BOOKING_ENQUIRY
-the hotel looks average,PACKAGE_OBJECTION
-"hey, expecte better for rs 150k",PACKAGE_OBJECTION
-not interested in this one,PACKAGE_OBJECTION
-price is too high,PACKAGE_OBJECTION
-can't affkrd this,PACKAGE_OBJECTION
-"no, something epse pls",PACKAGE_OBJECTION
-"no, something elze pls",PACKAGE_OBJECTION
-way over our budget,PACKAGE_OBJECTION
-"sir, too expensive yaar",PACKAGE_OBJECTION
-expected better for under 35k,PACKAGE_OBJECTION
-that's a lot of money for four nights,PACKAGE_OBJECTION
-can you reduce the price,PACKAGE_OBJECTION
-can you share the itinerary,INFORMATION_REQUEST
-who wjll receive us at the airport,INFORMATION_REQUEST
-are there travel notifications for columbia,INFORMATION_REQUEST
-"hi, what  is the weather like in sri lanka during eid",INFORMATION_REQUEST
-do you know about czrry ons out of tampa with spirit,INFORMATION_REQUEST
-how far is araku valley from the airport,INFORMATION_REQUEST
-what dovuments do we need,INFORMATION_REQUEST
-is there a conversion plug if you travel to australia,INFORMATION_REQUEST
-wat about vegetarian food,INFORMATION_REQUEST
-do i need any shots b4 i go to south africa,INFORMATION_REQUEST
-is the price per person or totwl,INFORMATION_REQUEST
-teol me how the weather is,INFORMATION_REQUEST
-give me your phone number 🤔,HUMAN_ASSISTANCE
-pls have someone call me in the evening,HUMAN_ASSISTANCE
-"you are not understanding, gie me a human",HUMAN_ASSISTANCE
-"hi sir, who can i call for this",HUMAN_ASSISTANCE
-conect me to an agent 🤔,HUMAN_ASSISTANCE
-transfer me to customer care 🤔,HUMAN_ASSISTANCE
-"hello team, stop asking questions, connect me to someone",HUMAN_ASSISTANCE
-"stop asking questions, clnnect me to someone",HUMAN_ASSISTANCE
-nede to speak with a travel expert,HUMAN_ASSISTANCE
-can sales team cotnact me,HUMAN_ASSISTANCE
-who can I call for this 🙏,HUMAN_ASSISTANCE
-"sir, can i get a call",HUMAN_ASSISTANCE
+"yes, finalize it",BOOKING_ENQUIRY
+"That's perfect. Book it for the same Friday, for that number of ppl 7",BOOKING_ENQUIRY
+Kindly inform me of TR6334 and  provide me with the train's identification.,BOOKING_ENQUIRY
+"it is possible to reserve a flight from miami, florida to cleveland, ga on february 16th and return in march 2019",BOOKING_ENQUIRY
+i want to book the 6 nights package,BOOKING_ENQUIRY
+please proceed with the booking,BOOKING_ENQUIRY
+I would like to book it for Friday for 7 ppl and will need a reference number,BOOKING_ENQUIRY
+the reviews of this hotel are negative. 🙄,PACKAGE_OBJECTION
+Other websites are not as costly,PACKAGE_OBJECTION
+can't afford this,PACKAGE_OBJECTION
+that's a lot of money for four days,PACKAGE_OBJECTION
+8 days is investing a lot of money.,PACKAGE_OBJECTION
+"170k total is all we have, anything cheaper",PACKAGE_OBJECTION
+the reviews of this hotel are bad,PACKAGE_OBJECTION
+too costly,PACKAGE_OBJECTION
+nope,PACKAGE_OBJECTION
+nlpe,PACKAGE_OBJECTION
+nop,PACKAGE_OBJECTION
+That's a considerable sum of money for 2 nights,PACKAGE_OBJECTION
+what is the refund policy,INFORMATION_REQUEST
+wat documents do we need,INFORMATION_REQUEST
+do you provide train tickets,INFORMATION_REQUEST
+can you provide me with any travel alerts for that specific country?,INFORMATION_REQUEST
+what is the number of carry ons that spirit permits during flights to dallas,INFORMATION_REQUEST
+hii exclusions,INFORMATION_REQUEST
+is it safe for women travellers,INFORMATION_REQUEST
+wat is the weather like in Udaipur in March,INFORMATION_REQUEST
+what currency do they use in sundarbans,INFORMATION_REQUEST
+are taxes inclued,INFORMATION_REQUEST
+would it be advantageous to have a socket converter when traveling to france,INFORMATION_REQUEST
+doesn't matter. i also need free parking,INFORMATION_REQUEST
+"the bot is not providing me with the required assistance, seek a human to assist me",HUMAN_ASSISTANCE
+Might I have a conversation with someone from your team,HUMAN_ASSISTANCE
+can someone call me on my number,HUMAN_ASSISTANCE
+hii is it possible for me to go to your ofgice?,HUMAN_ASSISTANCE
+talk  to agent,HUMAN_ASSISTANCE
+"you r not understanding, give me a human",HUMAN_ASSISTANCE
+May  I know their phone number?,HUMAN_ASSISTANCE
+might i have a conversation with someone from your team?,HUMAN_ASSISTANCE
+Great! Can I get the phone number?,HUMAN_ASSISTANCE
+is there a human i can tal to,HUMAN_ASSISTANCE
+I would like to talk wigh a travel expert,HUMAN_ASSISTANCE
+That sounds interesting. Can you just give me their phone number please?,HUMAN_ASSISTANCE
