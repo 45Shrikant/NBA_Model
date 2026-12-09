@@ -68,7 +68,7 @@ def main():
     out_p = path(cfg, "interim", "paraphrased_templates.jsonl")
     prev = read_jsonl(out_p)
     done = {r["orig_id"] for r in prev} | {r["orig_id"] for r in read_jsonl(path(cfg, "interim", "paraphrase_done.jsonl"))}
-    todo = [r for r in src if r["id"] not in done and len(r["template"].split()) >= 2]
+    todo = [r for r in src if r["id"] not in done and len(r["template"].split()) >= g.get("para_min_orig_tokens", 4)]
     if a.limit:
         todo = todo[: a.limit]
     print(f"{len(src)} templates, {len(done)} done, processing {len(todo)}")

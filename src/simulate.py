@@ -52,7 +52,15 @@ class Pools:
                     "sentiment": "NEGATIVE" if intent == "PACKAGE_OBJECTION" else "NEUTRAL",
                     "source": "public_seed", "label_source": self.public_label_source})
         if use_gpu:
+            g = cfg["gpu"]
+            orig_len = {t["id"]: len(t["template"].split())
+                        for t in read_jsonl(path(cfg, "interim", "templates_for_paraphrase.jsonl"))}
             for p in read_jsonl(path(cfg, "interim", "paraphrased_templates.jsonl")):
+                # re-apply the current quality filter (outputs may come from an older, looser run)
+                if p.get("sim", 1.0) < g["sim_min"] or p.get("sim", 0.0) > g["sim_max"]:
+                    continue
+                if orig_len.get(p["orig_id"], 99) < g.get("para_min_orig_tokens", 4):
+                    continue
                 self.para[p["pool"]].append({"id": p["id"], "template": p["template"], "intent": p["intent"],
                                              "sentiment": p["sentiment"], "source": "paraphrase"})
 

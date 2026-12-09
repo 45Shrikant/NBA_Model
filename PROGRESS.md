@@ -34,3 +34,7 @@
 - Tests: 17 pass (offsets after noise, BIO round trip, state merge, every NBA rule, simulator passes validate, determinism, split leakage, GPU-merge path).
 - Known issues: GPU stage not yet run (needs Colab); public-seed intents are keyword-rule labels until zero-shot labels are merged; sentiment is ~80% NEUTRAL; GREETING is the smallest intent class.
 - Next (user): run gpu/COLAB_RUN_ME.md, then `python -m src.build --merge-gpu-outputs`; review data/review/*.csv; fill gold templates.
+
+## GPU smoke test (Colab T4, --limit 200)
+- All three scripts ran: zero-shot 110 kept / 90 low-confidence; 420 paraphrases for 200 templates; 14 confident sentiment disagreements.
+- Issue: paraphrases with sim 0.70-0.79 and of very short templates drifted in meaning ("good evening team" -> "The team had a great evening."). Fix: sim_min 0.80, skip templates < 4 tokens, and the same filter is re-applied at merge time.

@@ -92,9 +92,10 @@ gpu:
   paraphrase_fallback: Vamsi/T5_Paraphrase_Paws
   paraphrases_per_template: 4
   embed_model: sentence-transformers/all-MiniLM-L6-v2
-  sim_min: 0.70
+  sim_min: 0.80                 # smoke test showed meaning drift at 0.70-0.79 on short templates
   sim_max: 0.97
   para_min_tokens: 3
+  para_min_orig_tokens: 4       # do not paraphrase templates shorter than this (greetings, "ok")
   para_max_tokens: 35
   batch_size: 32
 
