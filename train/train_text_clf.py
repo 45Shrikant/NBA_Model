@@ -64,8 +64,10 @@ def main():
                  "labels": l2i[r["label"]]} for i, r in enumerate(rows)]
 
     def collate(batch):
-        lab = torch.tensor([b.pop("labels") for b in batch])
-        out = tok.pad(batch, return_tensors="pt")
+        # do not mutate the dataset items (they are reused every epoch)
+        lab = torch.tensor([b["labels"] for b in batch])
+        out = tok.pad([{"input_ids": b["input_ids"], "attention_mask": b["attention_mask"]} for b in batch],
+                      return_tensors="pt")
         out["labels"] = lab
         return out
 
