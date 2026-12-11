@@ -17,6 +17,9 @@ import pandas as pd  # noqa: E402
 import streamlit as st  # noqa: E402
 
 from agent.agent import TravelAgent  # noqa: E402
+from agent.responder import Responder  # noqa: E402
+
+agent_gemini_status = Responder.gemini_status
 
 st.set_page_config(page_title="MyYatra Agent - Review", page_icon="🧳", layout="wide")
 
@@ -38,7 +41,7 @@ SENT_ICON = {"POSITIVE": "🟢", "NEUTRAL": "⚪", "NEGATIVE": "🔴"}
 
 @st.cache_resource
 def get_agent():
-    return TravelAgent(use_llm=False)
+    return TravelAgent()  # Gemini replies if GEMINI_API_KEY is in .env, else templates
 
 
 def fmt(v):
@@ -80,7 +83,7 @@ def render_details(out: dict):
         st.caption(f"decision: {pol['source']} · NLU: " + ", ".join(f"{k}={v}" for k, v in n["sources"].items()))
 
 
-def render_agent(out: dict, show_sample: bool):
+def render_agent(out: dict, show_reply: bool):
     if not out.get("action"):
         st.info(out["reply"])
         return
@@ -97,8 +100,14 @@ def render_agent(out: dict, show_sample: bool):
         st.success(f"Quotation **{q['quote_id']}**: {q['package']} · {q['duration']} · {q['price_per_person']} per person")
     if out.get("handoff"):
         st.warning("Conversation handed over to a human travel expert (trip details passed on).")
-    if show_sample:
-        st.caption("Sample wording: " + out["reply"])
+    if show_reply:
+        src = out.get("reply_source", "")
+        label = "Gemini" if src.startswith("gemini") else "template"
+        st.markdown(f"💬 {out['reply']}")
+        note = f"reply written by {label}" + (f" ({src.split(':', 1)[1]})" if label == "Gemini" else "")
+        if out.get("reply_error"):
+            note += f" · Gemini unavailable, used template: {out['reply_error']}"
+        st.caption(note)
 
 
 agent = get_agent()
@@ -111,8 +120,9 @@ with st.sidebar:
     status = agent.status()
     st.markdown("**Components**")
     for k, v in status.items():
-        if k != "reply":
-            st.markdown(f"- {k}: `{v}`")
+        st.markdown(f"- {k}: `{v}`")
+    for m, state in agent_gemini_status().items():
+        (st.warning if state != "available" else st.caption)(f"Gemini {m}: {state}")
     for k, e in agent.nlu.load_errors.items():
         st.error(f"{k} model failed to load, using rules: {e}")
     if st.button("🔄 New conversation", width='stretch'):
@@ -120,7 +130,7 @@ with st.sidebar:
         st.session_state.turns = []
         st.rerun()
     show_details = st.toggle("Show analysis under every message", value=True)
-    show_sample = st.toggle("Show sample reply wording", value=False)
+    show_reply = st.toggle("Show agent reply (natural language)", value=True)
     s = st.session_state.session
     st.markdown("**Current trip details**")
     st.json({k: v for k, v in s.state.slots.items() if v != "UNKNOWN"} or {})
@@ -139,7 +149,7 @@ for t in st.session_state.turns:
     with st.chat_message("user"):
         st.write(t["you"])
     with st.chat_message("assistant"):
-        render_agent(t["out"], show_sample)
+        render_agent(t["out"], show_reply)
         if show_details and t["out"].get("action"):
             with st.expander("Analysis of this message", expanded=True):
                 render_details(t["out"])

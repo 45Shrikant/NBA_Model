@@ -2,7 +2,7 @@
 
     python -m agent.cli              # chat; every turn prints intent, sentiment, entities, state,
                                      # missing info, stage and the next best action
-    python -m agent.cli --sample     # also print a template reply wording
+    python -m agent.cli --no-llm     # template replies only (skip Gemini even if .env has a key)
     python -m agent.cli --no-models  # rule-based NLU / playbook only (no trained models)
 
 Commands inside the chat: /new (restart), /state, /quit
@@ -18,7 +18,7 @@ from .agent import TravelAgent
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sample", action="store_true", help="also print template reply wording")
+    ap.add_argument("--no-llm", action="store_true", help="template replies only, skip Gemini")
     ap.add_argument("--no-models", action="store_true")
     a = ap.parse_args(argv)
     try:
@@ -26,7 +26,7 @@ def main(argv=None):
         sys.stdin.reconfigure(encoding="utf-8")
     except Exception:
         pass
-    agent = TravelAgent(use_models=not a.no_models, use_llm=False)
+    agent = TravelAgent(use_models=not a.no_models, use_llm=not a.no_llm)
     for k, e in agent.nlu.load_errors.items():
         print(f"WARNING: {k} model failed to load, using rules: {e}")
     print("components:", json.dumps(agent.status()))
@@ -49,14 +49,14 @@ def main(argv=None):
             print(json.dumps(s.state.slots, indent=1, ensure_ascii=False))
             continue
         out = s.reply(text)
-        show(out, a.sample)
+        show(out)
 
 
 def _f(v):
     return "-" if v in (None, "", "UNKNOWN", "NONE") else str(v)
 
 
-def show(out: dict, sample: bool = False) -> None:
+def show(out: dict) -> None:
     if not out.get("action"):
         print(f"agent> {out['reply']}\n")
         return
@@ -81,8 +81,9 @@ def show(out: dict, sample: bool = False) -> None:
         print(f"       quotation: {out['quote']['quote_id']} - {out['quote']['package']} {out['quote']['price_per_person']} pp")
     if out.get("handoff"):
         print("       handed over to a human expert")
-    if sample:
-        print(f"       (sample wording: {out['reply']})")
+    src = out.get("reply_source", "templates")
+    print(f"agent says> {out['reply']}")
+    print(f"       (reply by {src}" + (f"; Gemini unavailable: {out['reply_error']}" if out.get("reply_error") else "") + ")")
     if out.get("closed"):
         print("  (conversation closed - /new to start again)")
     print()

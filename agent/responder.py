@@ -1,7 +1,8 @@
 """Reply writer: turns the chosen action (+ state + package facts) into the agent's message.
 
-Gemini writes the reply when GEMINI_API_KEY is set; otherwise (or on any API error) a template
-reply is used. Gemini is told which action to perform and given only catalogue facts, so it
+Gemini writes the reply when GEMINI_API_KEY is set (.env). If Gemini is not configured, out of
+free-tier quota, slow or failing, the template reply is used instead and that model is paused for a
+cooldown, so the agent keeps working at full speed. Gemini is told which action to perform and given only catalogue facts, so it
 cannot change the decision or invent prices.
 """
 from __future__ import annotations
@@ -9,6 +10,8 @@ from __future__ import annotations
 import json
 import os
 import random
+import re
+import time
 import urllib.error
 import urllib.request
 
@@ -113,18 +116,46 @@ def template_reply(action: str, slots: dict, package: dict | None, quote: dict |
 
 
 # ----------------------------------------------------------------------------- Gemini
+# Free-tier keys run out (HTTP 429 RESOURCE_EXHAUSTED). A model that fails is put on cooldown so
+# the next messages go straight to templates instead of waiting on the API again; it is retried
+# automatically when the cooldown ends. The cooldown is shared by all sessions in the process.
+_COOLDOWN_UNTIL: dict[str, float] = {}   # model -> time.time() when it may be tried again
+_LAST_FAILURE: dict[str, str] = {}       # model -> short reason
+
+
+def _cooldown_seconds(status: int | None, body: str) -> float:
+    if status == 429 or "RESOURCE_EXHAUSTED" in body:
+        if "PerDay" in body or "per day" in body.lower():
+            return 3600.0                                   # daily quota: try again in an hour
+        m = re.search(r'"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"', body)
+        return min(max(float(m.group(1)) if m else 60.0, 10.0), 600.0)
+    if status in (400, 401, 403, 404):
+        return 1800.0                                       # bad key / model name: no point retrying soon
+    return 30.0                                             # timeout, network, 5xx, empty answer
+
+
 class Responder:
     def __init__(self, model: str | None = None, seed: int = 42, use_llm: bool = True):
-        self.key = os.environ.get("GEMINI_API_KEY") if use_llm else None
-        self.model = os.environ.get("GEMINI_MODEL") or model or "gemini-2.5-flash"
+        self.key = (os.environ.get("GEMINI_API_KEY") or "").strip() if use_llm else ""
+        primary = os.environ.get("GEMINI_MODEL") or model or "gemini-2.5-flash"
+        fallback = os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-2.5-flash-lite").strip()
+        self.models = [primary] + ([fallback] if fallback and fallback != primary else [])
+        self.timeout = float(os.environ.get("GEMINI_TIMEOUT", "12"))
         self.rng = random.Random(seed)
         self.last_error: str | None = None
 
     @property
     def source(self) -> str:
-        return f"gemini:{self.model}" if self.key else "templates"
+        return f"gemini:{self.models[0]}" if self.key else "templates"
 
-    def _gemini(self, action, slots, package, quote, history) -> str:
+    @staticmethod
+    def gemini_status() -> dict:
+        """model -> 'available' or 'cooling down Ns (reason)'; for the UI."""
+        now = time.time()
+        return {m: (f"cooling down {int(t - now)}s ({_LAST_FAILURE.get(m, '')})" if t > now else "available")
+                for m, t in _COOLDOWN_UNTIL.items()}
+
+    def _gemini(self, model, action, slots, package, quote, history) -> str:
         brief = {"ACTION": action, "ACTION_GOAL": ACTION_GOALS[action],
                  "KNOWN_TRIP_DETAILS": {k: v for k, v in slots.items() if not k.startswith("_") and _known(slots, k)},
                  "PACKAGE": package, "QUOTE": quote}
@@ -132,20 +163,44 @@ class Responder:
                     for h in history[-10:]]
         contents.append({"role": "user", "parts": [{"text": "INSTRUCTIONS FOR YOUR NEXT MESSAGE (not from the "
                                                             "customer):\n" + json.dumps(brief, ensure_ascii=False)}]})
-        body = {"systemInstruction": {"parts": [{"text": SYSTEM}]}, "contents": contents,
-                "generationConfig": {"temperature": 0.6, "maxOutputTokens": 300}}
-        req = urllib.request.Request(GEMINI_URL.format(model=self.model), json.dumps(body).encode(),
+        gen = {"temperature": 0.6, "maxOutputTokens": 400}
+        if "2.5-flash" in model:  # no hidden "thinking" tokens: faster, cheaper, and the reply is not cut off
+            gen["thinkingConfig"] = {"thinkingBudget": 0}
+        body = {"systemInstruction": {"parts": [{"text": SYSTEM}]}, "contents": contents, "generationConfig": gen}
+        req = urllib.request.Request(GEMINI_URL.format(model=model), json.dumps(body).encode(),
                                      {"Content-Type": "application/json", "x-goog-api-key": self.key})
-        with urllib.request.urlopen(req, timeout=30) as r:
+        with urllib.request.urlopen(req, timeout=self.timeout) as r:
             out = json.loads(r.read())
-        return out["candidates"][0]["content"]["parts"][0]["text"].strip()
+        parts = (out.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+        text = "".join(p.get("text", "") for p in parts).strip()
+        if not text:
+            raise ValueError(f"empty answer (finishReason={(out.get('candidates') or [{}])[0].get('finishReason')})")
+        return text
 
     def write(self, action: str, slots: dict, package: dict | None, quote: dict | None,
               history: list[dict]) -> tuple[str, str]:
+        """Gemini reply, or the template reply if Gemini is off, out of quota or failing. Never raises."""
+        self.last_error = None
         if self.key:
-            try:
-                return self._gemini(action, slots, package, quote, history), self.source
-            except (urllib.error.URLError, KeyError, IndexError, TimeoutError, ValueError) as e:
-                detail = e.read().decode()[:200] if isinstance(e, urllib.error.HTTPError) else str(e)
-                self.last_error = f"{type(e).__name__}: {detail}"
+            errors = []
+            for model in self.models:
+                if _COOLDOWN_UNTIL.get(model, 0) > time.time():
+                    errors.append(f"{model}: {self.gemini_status().get(model)}")
+                    continue
+                try:
+                    text = self._gemini(model, action, slots, package, quote, history)
+                    _COOLDOWN_UNTIL.pop(model, None)
+                    return text, f"gemini:{model}"
+                except Exception as e:  # noqa: BLE001 - any failure must fall back, never break the chat
+                    status = getattr(e, "code", None) if isinstance(e, urllib.error.HTTPError) else None
+                    try:
+                        body = e.read().decode("utf-8", "replace") if isinstance(e, urllib.error.HTTPError) else str(e)
+                    except Exception:  # noqa: BLE001
+                        body = str(e)
+                    reason = ("quota exhausted" if status == 429 or "RESOURCE_EXHAUSTED" in body
+                              else f"HTTP {status}" if status else type(e).__name__)
+                    _COOLDOWN_UNTIL[model] = time.time() + _cooldown_seconds(status, body)
+                    _LAST_FAILURE[model] = reason
+                    errors.append(f"{model}: {reason}")
+            self.last_error = "; ".join(errors)
         return template_reply(action, slots, package, quote, self.rng), "templates"
